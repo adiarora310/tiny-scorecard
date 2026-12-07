@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiny Portfolio Scorecard</title>
+  <meta name="description" content="Weekly outside-in view of Tiny Ltd. (TSX: TINY) and its portfolio companies, built from public data.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">Outside-in view, public data</p>
+        <h1>Tiny Portfolio Scorecard</h1>
+        <p class="sub">Tiny Ltd. (TSX: TINY) and its operating companies. All figures in CAD.</p>
+      </div>
+      <dl class="asof" id="asof"></dl>
+    </header>
+
+    <section id="changes" class="panel changes" hidden aria-labelledby="changes-h">
+      <h2 id="changes-h">What changed this week</h2>
+      <div id="changes-body"></div>
+    </section>
+
+    <section aria-labelledby="kpi-h">
+      <div class="section-head">
+        <h2 id="kpi-h">Holding company, <span id="kpi-q"></span></h2>
+        <p class="hint">Change vs the same quarter last year. Click any number for its source.</p>
+      </div>
+      <div class="kpis" id="kpis"></div>
+      <div class="kpis kpis-secondary" id="kpis2"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="chart-h">
+      <div class="section-head">
+        <h2 id="chart-h">Quarterly revenue and adjusted EBITDA</h2>
+        <ul class="legend" aria-hidden="true">
+          <li><span class="swatch s1"></span>Revenue</li>
+          <li><span class="swatch s2"></span>Adjusted EBITDA</li>
+        </ul>
+      </div>
+      <div class="chart" id="chart"></div>
+      <details class="table-view">
+        <summary>Show as table</summary>
+        <div class="scroll"><table id="qtable"></table></div>
+      </details>
+    </section>
+
+    <section class="panel" aria-labelledby="seg-h">
+      <div class="section-head">
+        <h2 id="seg-h">Segments, <span id="seg-q"></span></h2>
+        <p class="hint" id="seg-rule"></p>
+      </div>
+      <div class="scroll"><table id="segtable" class="segtable"></table></div>
+    </section>
+
+    <section id="portfolio-section" aria-labelledby="pf-h" hidden>
+      <div class="section-head">
+        <h2 id="pf-h">Portfolio companies</h2>
+        <p class="hint">Latest three headlines per company from public news feeds.</p>
+      </div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="notes" aria-labelledby="notes-h">
+      <h2 id="notes-h">Notes on the numbers</h2>
+      <ul id="notes"></ul>
+    </section>
+
+    <footer class="foot">
+      <p>Independent outside-in view built from public sources: Tiny Ltd. press releases (TMX Newsfile) and public news feeds. Not affiliated with or endorsed by Tiny Ltd. Not investment advice.</p>
+    </footer>
+  </div>
+  <div class="tip" id="tip" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

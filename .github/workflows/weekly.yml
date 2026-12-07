@@ -1,0 +1,43 @@
+name: Weekly refresh
+
+# Mondays 14:00 UTC = 6 am Pacific in winter (PST), 7 am in summer (PDT).
+# GitHub cron is UTC-only and can start a few minutes late under load.
+on:
+  schedule:
+    - cron: "0 14 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # About 10 HTTP requests: 1 newsfile RSS, 8 Google News RSS, 1 price.
+      - name: Fetch feeds, save snapshot, build diff
+        run: node scripts/fetch.mjs
+
+      # The push triggers a Vercel redeploy through its Git integration.
+      - name: Commit snapshot
+        run: |
+          git config user.name "scorecard-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Weekly snapshot $(date -u +%Y-%m-%d)"
+            git push
+          fi

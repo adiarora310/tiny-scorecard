@@ -1,0 +1,138 @@
+{
+  "_readme": "Hand-entered from Tiny Ltd. press releases on newsfilecorp.com. Amounts in CAD dollars (raw, not millions). Every value is {v, src}; src is a key in 'sources'. A value that could not be verified against its source is null and is not displayed. Verified 2026-12-06.",
+  "asOf": "2026-11-05",
+  "verifiedOn": "2026-12-06",
+  "currency": "CAD",
+  "sources": {
+    "q3_2026": { "title": "Tiny Reports Q3 2026 Results", "date": "2026-11-05", "url": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results" },
+    "q2_2026": { "title": "Tiny Reports Q2 2026 Results", "date": "2026-08-06", "url": "https://www.newsfilecorp.com/release/308288/Tiny-Reports-Q2-2026-Results" },
+    "q1_2026": { "title": "Tiny Reports Q1 2026 Results and Leadership Transition", "date": "2026-05-13", "url": "https://www.newsfilecorp.com/release/297278/Tiny-Reports-Q1-2026-Results-and-Leadership-Transition" },
+    "q4_2025": { "title": "Tiny Reports Q4 2025 and Full Year 2025 Results", "date": "2026-03-30", "url": "https://www.newsfilecorp.com/release/290377/Tiny-Reports-Q4-2025-and-Full-Year-2025-Results" },
+    "q3_2025": { "title": "Tiny Reports Q3 2025 Results", "date": "2025-11-13", "url": "https://www.newsfilecorp.com/release/274299/Tiny-Reports-Q3-2025-Results" },
+    "q2_2025": { "title": "Tiny Reports Q2 2025 Results", "date": "2025-08-12", "url": "https://www.newsfilecorp.com/release/262145/Tiny-Reports-Q2-2025-Results" }
+  },
+  "quarters": [
+    {
+      "id": "Q2 2025", "periodEnd": "2025-06-30",
+      "revenue":            { "v": 50000797, "src": "q2_2025" },
+      "adjEbitda":          { "v": 8232481,  "src": "q2_2025" },
+      "adjEbitdaMarginPct": { "v": 16,       "src": "q2_2026" },
+      "recurringRevenue":   { "v": 13194947, "src": "q2_2025" },
+      "recurringPct":       { "v": 26,       "src": "q2_2026" },
+      "arr":                { "v": 52779788, "src": "q2_2026" },
+      "netIncome":          { "v": 10990847, "src": "q2_2025" }
+    },
+    {
+      "id": "Q3 2025", "periodEnd": "2025-09-30",
+      "revenue":            { "v": 53990907, "src": "q3_2025" },
+      "adjEbitda":          { "v": 10145970, "src": "q3_2025" },
+      "adjEbitdaMarginPct": { "v": 19,       "src": "q3_2026" },
+      "recurringRevenue":   { "v": 16875479, "src": "q3_2025" },
+      "recurringPct":       { "v": 31,       "src": "q3_2026" },
+      "arr":                { "v": 67501916, "src": "q3_2026" },
+      "netIncome":          { "v": 116013,   "src": "q3_2025" }
+    },
+    {
+      "id": "Q4 2025", "periodEnd": "2025-12-31",
+      "revenue":            { "v": 51700133, "src": "q4_2025" },
+      "adjEbitda":          { "v": 9834039,  "src": "q4_2025" },
+      "adjEbitdaMarginPct": { "v": 19,       "src": "q4_2025" },
+      "recurringRevenue":   { "v": 17939111, "src": "q4_2025" },
+      "recurringPct":       { "v": 35,       "src": "q4_2025" },
+      "arr":                null,
+      "netIncome":          { "v": -40895264, "src": "q4_2025" }
+    },
+    {
+      "id": "Q1 2026", "periodEnd": "2026-03-31",
+      "revenue":            { "v": 51489881, "src": "q1_2026" },
+      "adjEbitda":          { "v": 9222534,  "src": "q1_2026" },
+      "adjEbitdaMarginPct": { "v": 18,       "src": "q1_2026" },
+      "recurringRevenue":   { "v": 17612620, "src": "q1_2026" },
+      "recurringPct":       { "v": 34,       "src": "q1_2026" },
+      "arr":                { "v": 70450480, "src": "q1_2026" },
+      "netIncome":          { "v": -10183463, "src": "q1_2026" }
+    },
+    {
+      "id": "Q2 2026", "periodEnd": "2026-06-30",
+      "revenue":            { "v": 51560349, "src": "q2_2026" },
+      "adjEbitda":          { "v": 10632014, "src": "q2_2026" },
+      "adjEbitdaMarginPct": { "v": 21,       "src": "q2_2026" },
+      "recurringRevenue":   { "v": 17394204, "src": "q2_2026" },
+      "recurringPct":       { "v": 34,       "src": "q2_2026" },
+      "arr":                { "v": 69576816, "src": "q2_2026" },
+      "netIncome":          { "v": -83020205, "src": "q2_2026" }
+    },
+    {
+      "id": "Q3 2026", "periodEnd": "2026-09-30",
+      "revenue":            { "v": 52254613, "src": "q3_2026" },
+      "adjEbitda":          { "v": 13187522, "src": "q3_2026" },
+      "adjEbitdaMarginPct": { "v": 25,       "src": "q3_2026" },
+      "recurringRevenue":   { "v": 17219911, "src": "q3_2026" },
+      "recurringPct":       { "v": 33,       "src": "q3_2026" },
+      "arr":                { "v": 68879644, "src": "q3_2026" },
+      "netIncome":          { "v": -2518582, "src": "q3_2026" }
+    }
+  ],
+  "latest": {
+    "quarter": "Q3 2026",
+    "priorYearQuarter": "Q3 2025",
+    "proFormaArr": { "v": 74985674, "src": "q3_2026", "note": "Includes ~C$5.35M unaudited Oso Cloud ARR (acquired 1 Oct 2026) added to 9-month-basis ARR of C$69.6M." },
+    "balanceSheet": {
+      "asAt": "2026-09-30",
+      "cash":      { "v": 39486518,  "src": "q3_2026" },
+      "totalDebt": { "v": 139565972, "src": "q3_2026", "note": "Includes face value of 11% convertible debentures (C$36.1M)." },
+      "netDebt":   { "v": 100079454, "src": "q3_2026" },
+      "netDebtToLtmAdjEbitda": { "v": 2.3, "src": "q3_2026" },
+      "prior": {
+        "asAt": "2026-06-30",
+        "cash":      { "v": 31566316,  "src": "q3_2026" },
+        "totalDebt": { "v": 142028172, "src": "q3_2026" },
+        "netDebt":   { "v": 110461856, "src": "q3_2026" },
+        "netDebtToLtmAdjEbitda": { "v": 2.8, "src": "q3_2026" }
+      }
+    },
+    "segments": [
+      {
+        "name": "Digital Services", "what": "Metalab (design and product agency)",
+        "revenue": { "v": 19603395, "src": "q3_2026" }, "revenuePriorYear": { "v": 18576813, "src": "q3_2026" },
+        "reportedYoyPct": { "v": 6, "src": "q3_2026" }, "constantCurrencyYoyPct": { "v": 4, "src": "q3_2026" }, "organicYoyPct": { "v": 12, "src": "q3_2026" },
+        "adjEbitda": { "v": 7234670, "src": "q3_2026" }, "adjEbitdaMarginPct": { "v": 37, "src": "q3_2026" },
+        "yoyHistory": [ { "q": "Q1 2026", "v": -23, "src": "q1_2026" }, { "q": "Q2 2026", "v": -18, "src": "q2_2026" }, { "q": "Q3 2026", "v": 6, "src": "q3_2026" } ]
+      },
+      {
+        "name": "Software and Apps", "what": "Serato (DJ software) and WeCommerce (Shopify apps and themes)",
+        "revenue": { "v": 22105584, "src": "q3_2026" }, "revenuePriorYear": { "v": 23232167, "src": "q3_2026" },
+        "reportedYoyPct": { "v": -5, "src": "q3_2026" }, "constantCurrencyYoyPct": { "v": -6, "src": "q3_2026" }, "organicYoyPct": { "v": -5, "src": "q3_2026" },
+        "adjEbitda": { "v": 8394250, "src": "q3_2026" }, "adjEbitdaMarginPct": { "v": 38, "src": "q3_2026" },
+        "yoyHistory": [ { "q": "Q1 2026", "v": 77, "src": "q1_2026" }, { "q": "Q2 2026", "v": 24, "src": "q2_2026" }, { "q": "Q3 2026", "v": -5, "src": "q3_2026" } ]
+      },
+      {
+        "name": "Creative Platform", "what": "Dribbble and Creative Market",
+        "revenue": { "v": 8914782, "src": "q3_2026" }, "revenuePriorYear": { "v": 10015307, "src": "q3_2026" },
+        "reportedYoyPct": { "v": -11, "src": "q3_2026" }, "constantCurrencyYoyPct": { "v": -13, "src": "q3_2026" }, "organicYoyPct": { "v": -11, "src": "q3_2026" },
+        "adjEbitda": { "v": 301623, "src": "q3_2026" }, "adjEbitdaMarginPct": { "v": 3, "src": "q3_2026" },
+        "yoyHistory": [ { "q": "Q1 2026", "v": -13, "src": "q1_2026" }, { "q": "Q2 2026", "v": 13, "src": "q2_2026" }, { "q": "Q3 2026", "v": -11, "src": "q3_2026" } ]
+      },
+      {
+        "name": "Other", "what": "Corporate and remaining businesses (We Work Remotely sold in Q3 2025)",
+        "revenue": { "v": 1630852, "src": "q3_2026" }, "revenuePriorYear": { "v": 2166620, "src": "q3_2026" },
+        "reportedYoyPct": { "v": -25, "src": "q3_2026" }, "constantCurrencyYoyPct": { "v": -25, "src": "q3_2026" }, "organicYoyPct": { "v": -1, "src": "q3_2026" },
+        "adjEbitda": { "v": -2743021, "src": "q3_2026" }, "adjEbitdaMarginPct": null,
+        "yoyHistory": [ { "q": "Q1 2026", "v": -20, "src": "q1_2026" }, { "q": "Q2 2026", "v": -21, "src": "q2_2026" }, { "q": "Q3 2026", "v": -25, "src": "q3_2026" } ]
+      }
+    ]
+  },
+  "fy2025": {
+    "revenue":   { "v": 203753802, "src": "q4_2025" },
+    "netIncome": { "v": -33793802, "src": "q4_2025" },
+    "adjEbitda": { "v": 37928694,  "src": "q4_2025" }
+  },
+  "notes": [
+    { "text": "ARR is Tiny's own definition: quarterly recurring revenue x 4. The Q3 2026 release also cites C$69.6M ARR on a nine-month basis; pro forma ARR of C$75.0M builds on that figure.", "src": "q3_2026" },
+    { "text": "The Q4 2025 release reports no quarterly ARR or segment revenue, so those cells are blank rather than estimated.", "src": "q4_2025" },
+    { "text": "Q2 2026 net loss includes C$80.7M of non-cash impairments at WeCommerce and Creative Market.", "src": "q3_2026" },
+    { "text": "Leverage at 31 Dec 2025 was reported as 2.4x in the Q4 2025 release and 2.8x in the Q3 2026 release; this page uses the latest basis.", "src": "q3_2026" },
+    { "text": "Segment YoY uses each release's own reported comparatives. Q3 2026 decline is partly the disposal of We Work Remotely and Z1; organic revenue was flat.", "src": "q3_2026" }
+  ],
+  "unverified": []
+}

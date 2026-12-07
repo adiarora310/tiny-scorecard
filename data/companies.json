@@ -1,0 +1,98 @@
+{
+  "_readme": "Hand-maintained. Descriptions come from Tiny's own press releases (src). 'query' is the Google News RSS search; 'titleMust' is a case-sensitive regex a headline must match; 'titleNot' is a case-insensitive regex that drops noise.",
+  "companies": [
+    {
+      "id": "tiny",
+      "name": "Tiny Ltd.",
+      "segment": "Holding company",
+      "what": "Canadian holding company that acquires and holds internet businesses for the long term.",
+      "src": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
+      "homepage": "https://www.tiny.com",
+      "query": "\"Tiny Ltd\" OR \"TSX:TINY\" OR \"TSX: TINY\"",
+      "titleMust": "Tiny",
+      "titleNot": "stock price|share price|quote|price target|stock forecast",
+      "includeReleases": true
+    },
+    {
+      "id": "metalab",
+      "name": "Metalab",
+      "segment": "Digital Services",
+      "what": "Design and product agency that helps leading companies design, build and ship digital products.",
+      "src": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
+      "homepage": "https://www.metalab.com",
+      "query": "Metalab -yogurt -protein -supplement",
+      "titleMust": "Metalab",
+      "titleNot": "yogurt|protein|supplement|superfood"
+    },
+    {
+      "id": "serato",
+      "name": "Serato",
+      "segment": "Software and Apps",
+      "what": "DJ software used by professional and hobbyist DJs; 71% recurring revenue as of Q3 2026.",
+      "src": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
+      "homepage": "https://serato.com",
+      "query": "Serato",
+      "titleMust": "Serato",
+      "titleNot": "\\d+\\.\\d+(\\.\\d+)?\\s+[–-]\\s"
+    },
+    {
+      "id": "wecommerce",
+      "name": "WeCommerce",
+      "segment": "Software and Apps",
+      "what": "Collection of app and theme businesses serving Shopify and other e-commerce merchants.",
+      "src": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
+      "homepage": "https://www.wecommerce.co",
+      "query": "WeCommerce",
+      "titleMust": "WeCommerce",
+      "titleNot": "share price|stock price|TSXV:WE|CVE:WE|TSX:WE|shareholders|stock"
+    },
+    {
+      "id": "oso",
+      "name": "Oso Cloud",
+      "segment": "Software (acquired 1 Oct 2026)",
+      "what": "Authorization software for developers; added about C$5.3M of ARR at acquisition.",
+      "src": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
+      "homepage": "https://www.osohq.com",
+      "query": "\"Oso Cloud\" OR \"Oso Security\"",
+      "titleMust": "Oso",
+      "titleNot": "best .* tools|top \\d+"
+    },
+    {
+      "id": "dribbble",
+      "name": "Dribbble",
+      "segment": "Creative Platform",
+      "what": "Social network and hiring platform for designers and digital creatives.",
+      "src": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
+      "homepage": "https://dribbble.com",
+      "query": "Dribbble",
+      "titleMust": "Dribbble",
+      "titleNot": "employees|headcount|tutorial|speed coding| vs\\.? |alternatives|review|best .* (sites|websites)"
+    },
+    {
+      "id": "creativemarket",
+      "name": "Creative Market",
+      "segment": "Creative Platform",
+      "what": "Online marketplace for digital design assets such as fonts, graphics and templates.",
+      "src": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
+      "homepage": "https://creativemarket.com",
+      "query": "\"Creative Market\" (fonts OR templates OR designers OR Dribbble OR Tiny OR assets OR design)",
+      "titleMust": "Creative Market",
+      "titleNot": "\\b(christmas|holiday|annual|bar|grill|hall|fair|festival|artisans?|coolest|craft|church|library|museum|nonprofit|pop-up)\\b"
+    },
+    {
+      "id": "letterboxd",
+      "name": "Letterboxd",
+      "segment": "Tiny Fund I (not consolidated)",
+      "what": "Social network for film discovery and discussion; 33M+ members at Q3 2026. Held by Tiny Fund I, in which Tiny has a 21.41% interest.",
+      "src": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
+      "homepage": "https://letterboxd.com",
+      "status": {
+        "text": "Sale to The New York Times announced 7 Dec 2026 at a C$471M valuation; Tiny expects about C$110M.",
+        "src": "https://www.newsfilecorp.com/release/327432/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million"
+      },
+      "query": "Letterboxd (Tiny OR \"New York Times\" OR members OR acquisition OR funding OR CEO OR app)",
+      "titleMust": "Letterboxd",
+      "titleNot": "review:|'s letterboxd|my letterboxd|letterboxd review|top \\d+ films|ranked by letterboxd|highest.rated"
+    }
+  ]
+}

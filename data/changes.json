@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-12-07T20:12:09.794Z",
+  "from": {
+    "date": "2026-11-30",
+    "fetchedAt": "2026-11-30T14:00:00.000Z",
+    "reconstructed": true
+  },
+  "to": {
+    "date": "2026-12-07",
+    "fetchedAt": "2026-12-07T20:11:57.147Z"
+  },
+  "hasChanges": true,
+  "releases": [
+    {
+      "title": "Tiny Announces Agreement to Sell Letterboxd to The New York Times for C$471 Million",
+      "url": "https://www.newsfilecorp.com/release/327432/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million",
+      "source": "Tiny press release",
+      "date": "2026-12-07T13:00:00.000Z"
+    }
+  ],
+  "headlines": [
+    {
+      "id": "tiny",
+      "name": "Tiny Ltd.",
+      "items": [
+        {
+          "title": "Tiny Ltd. sells Letterboxd to New York Times for $330M",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGxwbDBuWGsxWVhPdGs0R0xnVUxqRUdoNTI5c18yUmlCRU0xbzFHRlowTm56R1NhZmZRWUhUbHNEUmxnaE44WV9KRDBmQ0JiX1JlOUZ6QjZ6Y3VNSkhUTTNPSnp1MjIzdERDN3B5ejA3TnM1SnFoWkY1S3dBb0VjOEwxQzVRV0tsVjAyVDFSZXdUZl9sbnpWNG5xUHdFV0ZMeEgtb21FcU5oTmFIdGRSTXlidw?oc=5",
+          "source": "Investing.com Canada",
+          "date": "2026-12-07T13:50:17.000Z"
+        },
+        {
+          "title": "Tiny Ltd. (TINY) Expects About C$110M From Letterboxd Sale",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1Y5YWpPVHFWVnpOMTI5NU9TQ2p2LTBSYlVIekcwM3J3dFlwd21DWUQ5Y0JBNDlQWUFscmRYV2RMWTlIa2ZpM1lIbDh2c0xwM3dCU1ZfNGZyMnBNVEFMZFN0WVB3RDZMa0I4bUp0NGlRQjhNT3JEbzdkZ3E5bnk5clRvVlBwcXY1U1FJYjZ5VlFGOUNyeEhXNjMzMV95Ny1Ta1R1alVnWlB6TlNBaDJSeVlQck1ZTDZ4?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-07T13:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "serato",
+      "name": "Serato",
+      "items": [
+        {
+          "title": "Algoriddim's djay Pro 6 Lands Two Star DJs as Serato Faces Defections",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iTWlOOUZxcWVBRDUydWFKWTVTY29POGhLTHBTeEs5aVEwdUVzMG1rY2FIZU1LTTVHVTlIRHRLa0pxZWI2aFhNb01kaWk2MnNWV1ExQi1pMkYwYVBGc0cweGdsZm9LQ0lneGtuRWZGWVhEcERSRlE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-02T22:25:00.000Z"
+        },
+        {
+          "title": "Two of the world's top DJs leave Serato for djay Pro 6",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjgwZ0hJd1NiVkNDVXJaUzVVTkFRWTdXYloxWWlDZmp1Y04tb1lFUjNYR0Y1MTFPQk9XbXk5NG5rMko5X1BBTHpqMmFjVzJ0dTdaR0JobzNLQmFZak9oSzl4Y2UyR1VkV09aenRiMHVYS3FpVFRDV0hTQ2RJbGVwVl92Y2kzelpsZ3RQOUxCYjExaDVfR055RURVanljd0NM?oc=5",
+          "source": "Notebookcheck",
+          "date": "2026-12-02T21:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "creativemarket",
+      "name": "Creative Market",
+      "items": [
+        {
+          "title": "Creative Market Brings Design Asset Discovery to Claude and ChatGPT",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTJjR0h4TFZ5ajBCdDZLQkxmWkxKUDYzdWdLRkNWd2FOcWhmNVM4SmJvSEZnbWgzVEsxLVM5Vy1Fc193R2tfdXBLVDZHTlhqa2NRNXBCd1FZT2pvR2tzWk52Y3NkWU9jMXM2QkdVYUx0dWxYaThTWUxPN1V4SFVkY3piZXZuT0d2ZWFDY1p4OHdDc2t4ZkpRVXpuTUZuRjBY?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-04T14:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "letterboxd",
+      "name": "Letterboxd",
+      "items": [
+        {
+          "title": "Morgan Lewis Represents The New York Times Company in Letterboxd Acquisition",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcDA0Y2h1Z2tPclhUSWhzbldVZFF4MGREUVVLNHB0QkZXN0p4STV5eWtRbTUtUk5OZDA0NzkwV25xbGFqbDNOaWxEeWZxaHNPYk4tMzVreVIwY09GSmVEb0JGNWkxN2R1YWNtYm5WR3NjbUxyekU5XzQwX29LMjZia29CeE1yWWRtOUtOV3NFSU1sM3ZIOTdnTUNiYXI1d3BhWnVfODBULXNRUEM0MDlxbW9jRk5QZm9P?oc=5",
+          "source": "Morgan Lewis",
+          "date": "2026-12-07T19:55:06.000Z"
+        },
+        {
+          "title": "The New York Times plans to buy film review site Letterboxd for $330 million",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2N0xoTUNTTnFvUjZkLXNzSlFNTzM4OFVoRGZ1Tkt2aHB0VC03UUtJQkp3TW9RS1N6ZS1nNDQ4WG96MUljQXg3NmRYMHkzaERNbllJdVA3YzlRbXVVTjBUcHVoYk5WM0gteno3SFhnOHZJYi1vR2c?oc=5",
+          "source": "The Press Democrat",
+          "date": "2026-12-07T19:47:11.000Z"
+        },
+        {
+          "title": "Letterboxd's founders started it as a side project. Now the New York Times is paying $330 million",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlhPbWk4R2tBTXA1YnJwZjFXc1FkLUJ5bHk3bXZRVnEzaWgxVldLUzVlc3YxbTRGSTBsbXN4c0dyeWxUYzlEdzBhY3NETzR6MGhSelg3bW12cGZQbVoyanNRdzVtbGsxc0xlOG1tWWtSOGFQQ3FvNE1vajVmRDdYLUF2MkhqY3JvN1U0?oc=5",
+          "source": "Fortune",
+          "date": "2026-12-07T19:13:00.000Z"
+        },
+        {
+          "title": "Victoria company to sell stake in Letterboxd to New York Times",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONWU1dTJCREVrWEJTZ3JQTTBsQkhmZXI2aEkwTWpuYVRTNUFOX0lDcHBiN19ZWmRyRFI0LVd3TS1xb1k2azBDSTRMbWkzSm9vUDZmeV92VGlzaVlLNy00M3FwMFc4ZGp6Q1lhakJ1NHRFWmpvalRCNkx1YXhHYTNDN29CSnFtRVV6Y1dvNC1wV3pmbGtzTURNM1BnaDFtTFlXZ05lMmdEbVdDbzVXUURZ?oc=5",
+          "source": "Times Colonist",
+          "date": "2026-12-07T19:00:00.000Z"
+        },
+        {
+          "title": "With Letterboxd, the New York Times Is Betting $330 Million on Community | Analysis",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR0l0TldfUlFiMXZYa0M3YUkxc1FFV2dtUFlRWEJFbWxsRC1GNjVhdy1ncVhMSzllbGExMldOYmJ3d0pnQlY3eVJKLTlVM0hScmNOVFp3c1VaX1gySEU1cGVSaTYtOGxvWmlqQ1RMbXRUZ25lQmxST0s0Uy1Lc21ycWFpXzBXS3c0T0E?oc=5",
+          "source": "Yahoo Finance UK",
+          "date": "2026-12-07T18:58:58.000Z"
+        }
+      ]
+    }
+  ],
+  "price": {
+    "symbol": "TINY.TO",
+    "from": 6.3,
+    "fromDate": "2026-11-27",
+    "to": 6.5,
+    "toDate": "2026-12-07",
+    "live": true,
+    "changePct": 3.2,
+    "src": "https://finance.yahoo.com/quote/TINY.TO/history/"
+  },
+  "summary": "1 new Tiny release, 10 new headlines across 4 companies, share price +3.2%"
+}
