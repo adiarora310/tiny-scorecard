@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-07T20:11:57.147Z",
+  "fetchedAt": "2026-12-07T20:45:29.820Z",
   "snapshotDate": "2026-12-07",
   "requests": 10,
   "errors": [],
   "price": {
     "symbol": "TINY.TO",
     "currency": "CAD",
-    "close": 6.5,
+    "close": 6.3,
     "closeDate": "2026-12-07",
     "live": true,
     "prevClose": 6.4,
     "prevDate": "2026-11-30",
-    "changePct": 1.6,
+    "changePct": -1.6,
     "src": "https://finance.yahoo.com/quote/TINY.TO/history/"
   },
   "releases": [
@@ -371,17 +371,17 @@
       "stale": false,
       "items": [
         {
+          "title": "New York Times to buy film site Letterboxd for $330 million",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXdMVGwwdHhaa0xZU1pNWDlxcktYeU14emp2YWtTME40bWFRZHZpYW9GbW1wZm03NzlRcWhFUU1Md0h4RlhEeERVaHNqV1VhcW95MWh4X19nbWdEV2FYanNXa01kenZXc0ZUdzBaMXozU1Q5ekhOWWxlakV6cGZwaTBB?oc=5",
+          "source": "PPC Land",
+          "date": "2026-12-07T20:15:15.000Z",
+          "isNew": true
+        },
+        {
           "title": "Morgan Lewis Represents The New York Times Company in Letterboxd Acquisition",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcDA0Y2h1Z2tPclhUSWhzbldVZFF4MGREUVVLNHB0QkZXN0p4STV5eWtRbTUtUk5OZDA0NzkwV25xbGFqbDNOaWxEeWZxaHNPYk4tMzVreVIwY09GSmVEb0JGNWkxN2R1YWNtYm5WR3NjbUxyekU5XzQwX29LMjZia29CeE1yWWRtOUtOV3NFSU1sM3ZIOTdnTUNiYXI1d3BhWnVfODBULXNRUEM0MDlxbW9jRk5QZm9P?oc=5",
           "source": "Morgan Lewis",
           "date": "2026-12-07T19:55:06.000Z",
-          "isNew": true
-        },
-        {
-          "title": "The New York Times plans to buy film review site Letterboxd for $330 million",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2N0xoTUNTTnFvUjZkLXNzSlFNTzM4OFVoRGZ1Tkt2aHB0VC03UUtJQkp3TW9RS1N6ZS1nNDQ4WG96MUljQXg3NmRYMHkzaERNbllJdVA3YzlRbXVVTjBUcHVoYk5WM0gteno3SFhnOHZJYi1vR2c?oc=5",
-          "source": "The Press Democrat",
-          "date": "2026-12-07T19:47:11.000Z",
           "isNew": true
         },
         {

@@ -1,0 +1,7 @@
+# Tiny Portfolio Scorecard
+
+1. **What it is:** a one-page weekly outside-in view of Tiny Ltd. (TSX: TINY): holding-company KPIs, segment flags, a card per portfolio company, and a "what changed this week" box. Built only from public data and not affiliated with Tiny.
+2. **Data sources:** Tiny's press releases on TMX Newsfile (financials typed by hand into `data/financials.json`, each value linked to its release and checked against the release text, because they change only quarterly), Tiny's newsfile RSS, Google News RSS (one search per company, filters in `data/companies.json`), and the TINY.TO daily price from Yahoo Finance's public chart endpoint.
+3. **How it updates:** a GitHub Action runs `node scripts/fetch.mjs` every Monday at 14:00 UTC (6 am PT in winter, 7 am in summer). The script saves `data/snapshots/YYYY-MM-DD.json`, diffs it against the previous snapshot into `data/changes.json`, and commits; the push redeploys Vercel. The first baseline (2026-11-30) was reconstructed from timestamped feeds with `--as-of`.
+4. **Cost:** $0. Static site on Vercel Hobby, about 1 minute of GitHub Actions a week (public repo), no paid APIs or keys. Each weekly run makes **10 HTTP requests** (1 newsfile RSS + 8 Google News RSS + 1 price), so about 43 a month.
+5. **With internal data I'd add:** a weekly scorecard of real operating KPIs per company (bookings, net revenue retention, churn, cash conversion, headcount) against budget, so the Monday view shows causes, not just headlines.
