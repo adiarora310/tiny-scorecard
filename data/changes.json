@@ -1,69 +1,50 @@
 {
-  "generatedAt": "2026-12-07T20:46:32.344Z",
+  "generatedAt": "2026-12-15T11:16:54.547Z",
   "from": {
-    "date": "2026-11-30",
-    "fetchedAt": "2026-11-30T14:00:00.000Z",
-    "reconstructed": true
+    "date": "2026-12-07",
+    "fetchedAt": "2026-12-07T20:46:31.744Z",
+    "reconstructed": false
   },
   "to": {
-    "date": "2026-12-07",
-    "fetchedAt": "2026-12-07T20:46:31.744Z"
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T11:16:53.919Z"
   },
   "hasChanges": true,
-  "releases": [
-    {
-      "title": "Tiny Announces Agreement to Sell Letterboxd to The New York Times for C$471 Million",
-      "url": "https://www.newsfilecorp.com/release/327432/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million",
-      "source": "Tiny press release",
-      "date": "2026-12-07T13:00:00.000Z"
-    }
-  ],
+  "releases": [],
   "headlines": [
     {
       "id": "tiny",
       "name": "Tiny Ltd.",
       "items": [
         {
-          "title": "Tiny Ltd. sells Letterboxd to New York Times for $330M",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGxwbDBuWGsxWVhPdGs0R0xnVUxqRUdoNTI5c18yUmlCRU0xbzFHRlowTm56R1NhZmZRWUhUbHNEUmxnaE44WV9KRDBmQ0JiX1JlOUZ6QjZ6Y3VNSkhUTTNPSnp1MjIzdERDN3B5ejA3TnM1SnFoWkY1S3dBb0VjOEwxQzVRV0tsVjAyVDFSZXdUZl9sbnpWNG5xUHdFV0ZMeEgtb21FcU5oTmFIdGRSTXlidw?oc=5",
-          "source": "Investing.com Canada",
-          "date": "2026-12-07T13:50:17.000Z"
+          "title": "S&P/TSX Composite Spotlight: Tiny Draws Investor Attention as Key Catalysts Approach (TSX:TINY)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2kydDdJNDhuRFlyNjEyNE1Rc2xpc2FMVmw2WjVBbEg1SGswUjRQbDFSVEdicnNXTk1iZ0ItNmU2U1o2ZlRiWDVkTUhCU3JvSVRrOFZYS0xOMXRSYm9yMnQzakVidTdmejFfaHlrVU5xTGQ1bUFXbHBxYWpDeXM5enBJeE1EMW1UUEJJY0pERF9QUEFPRmxVUmNvMGJlZENLNGtfUndEY3hkSFFTVEJFaXRKWGtfZXRISFZUa3RrV1dvdw?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-14T16:41:00.000Z"
         },
         {
-          "title": "Tiny Ltd. (TINY) Expects About C$110M From Letterboxd Sale",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1Y5YWpPVHFWVnpOMTI5NU9TQ2p2LTBSYlVIekcwM3J3dFlwd21DWUQ5Y0JBNDlQWUFscmRYV2RMWTlIa2ZpM1lIbDh2c0xwM3dCU1ZfNGZyMnBNVEFMZFN0WVB3RDZMa0I4bUp0NGlRQjhNT3JEbzdkZ3E5bnk5clRvVlBwcXY1U1FJYjZ5VlFGOUNyeEhXNjMzMV95Ny1Ta1R1alVnWlB6TlNBaDJSeVlQck1ZTDZ4?oc=5",
-          "source": "TradingView",
-          "date": "2026-12-07T13:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "serato",
-      "name": "Serato",
-      "items": [
-        {
-          "title": "Algoriddim's djay Pro 6 Lands Two Star DJs as Serato Faces Defections",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iTWlOOUZxcWVBRDUydWFKWTVTY29POGhLTHBTeEs5aVEwdUVzMG1rY2FIZU1LTTVHVTlIRHRLa0pxZWI2aFhNb01kaWk2MnNWV1ExQi1pMkYwYVBGc0cweGdsZm9LQ0lneGtuRWZGWVhEcERSRlE?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-02T22:25:00.000Z"
+          "title": "Tiny Ltd. (TSX:TINY) Agrees to Transfer Letterboxd to a Major U.S. Media Company",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDZKTDVqUTBxb3R4b0NKNWRkc1RXOGdPanl5RFRKWXFyelhabGVmTVR1Sl9Yd1Q2NDlPQnZJaS1tNmRrN2M2RFZlUktIdWRlMUNTTk1jNVU3UWpfY1JneUc1VUxISXI5ZHpFcXk0NmN1NkRPLWtGTjM3dDFKdnE0b09mYS1MVzZ2bk8yVXFqakRHUTJnTDJSaHZROUtEdlBfUjJVd1RUbmNOd2pGUHk2anZJQm9qRFhVUkVhUg?oc=5",
+          "source": "Kalkine Media",
+          "date": "2026-12-13T21:44:00.000Z"
         },
         {
-          "title": "Two of the world's top DJs leave Serato for djay Pro 6",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjgwZ0hJd1NiVkNDVXJaUzVVTkFRWTdXYloxWWlDZmp1Y04tb1lFUjNYR0Y1MTFPQk9XbXk5NG5rMko5X1BBTHpqMmFjVzJ0dTdaR0JobzNLQmFZak9oSzl4Y2UyR1VkV09aenRiMHVYS3FpVFRDV0hTQ2RJbGVwVl92Y2kzelpsZ3RQOUxCYjExaDVfR055RURVanljd0NM?oc=5",
-          "source": "Notebookcheck",
-          "date": "2026-12-02T21:54:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "creativemarket",
-      "name": "Creative Market",
-      "items": [
+          "title": "Letterboxd sale a boon to Tiny (TSX:TINY), this analyst says",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcl9uMlEzU0J5Qm5GWExnWGIwOEdUNm15VkNueXVkeWhURWE3STM1dGRWMy1HYnYzejZ2SU9TTHl3Y1FTWVhqbDhIMWdLU2hTNHBXRzBrT1NwS3FRd2VXbGZucmdlSnpSc0N4ZjZrTGdNM3A1ejdBYmtCXzZxTzlvUHF4MDlFNmdJTVFoeXVUdXhlYkhYTFFEYlk3QQ?oc=5",
+          "source": "Cantech Letter",
+          "date": "2026-12-11T16:49:43.000Z"
+        },
         {
-          "title": "Creative Market Brings Design Asset Discovery to Claude and ChatGPT",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTJjR0h4TFZ5ajBCdDZLQkxmWkxKUDYzdWdLRkNWd2FOcWhmNVM4SmJvSEZnbWgzVEsxLVM5Vy1Fc193R2tfdXBLVDZHTlhqa2NRNXBCd1FZT2pvR2tzWk52Y3NkWU9jMXM2QkdVYUx0dWxYaThTWUxPN1V4SFVkY3piZXZuT0d2ZWFDY1p4OHdDc2t4ZkpRVXpuTUZuRjBY?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-04T14:55:00.000Z"
+          "title": "Tiny Ltd. (TSX:TINY) Agrees to Sale of Letterboxd to The New York Times for C$471 Million",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGI2SVpYMTF6M3RvWnBxQ0E0dl9tTHZja2ZrbWtLb1dKZTE5ampyX1ZlVlctcjN0T0R2MG1pLVY3OFB3VTRtQzFOY2pvWmlWenVQSFYxdkU3cENqcDU4bnRNWXU3bE9DOExDMEpnV3N4N3l0U2J1VlNvSmhXaDVmTmgwdDhRbDJBa2xHbzlfVmJUSVhyN2NjUVpjSDVpNnJRdzY4aml1SWRqT1dzb0o0Y2t4TjRlRWJsWE5n?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-11T13:09:00.000Z"
+        },
+        {
+          "title": "Tiny Ltd. (TSX:TINY) Set for Large Payout From Letterboxd Sale to NYT",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWZyZm40cUlfVWdkdk91cDlNLUd4V1VPNmRXcjBVc2JhcGlVaEJrakNJajFMS0oxVXRURExjRG5UOGxtWk9COEtWRWVuazBXaHBmOUZNM1g5b252aXZBTkdDeXlKcFVlY3l4ZlNDeW1HbnpDUEtOR3dDdGhaMmE5dmZwNE9FM21Zbmg4WUJYazZzbXR0c3lFZS1mcjVHYm5XQl9CSnI3ajM5X2lwdllDeHcwTnM?oc=5",
+          "source": "Kalkine Media",
+          "date": "2026-12-10T11:36:00.000Z"
         }
       ]
     },
@@ -72,34 +53,34 @@
       "name": "Letterboxd",
       "items": [
         {
-          "title": "New York Times to buy film site Letterboxd for $330 million",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXdMVGwwdHhaa0xZU1pNWDlxcktYeU14emp2YWtTME40bWFRZHZpYW9GbW1wZm03NzlRcWhFUU1Md0h4RlhEeERVaHNqV1VhcW95MWh4X19nbWdEV2FYanNXa01kenZXc0ZUdzBaMXozU1Q5ekhOWWxlakV6cGZwaTBB?oc=5",
-          "source": "PPC Land",
-          "date": "2026-12-07T20:15:15.000Z"
+          "title": "A fan’s ode to Letterboxd, New Zealand’s greatest modern cultural export",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5",
+          "source": "The Spinoff",
+          "date": "2026-12-15T01:48:48.000Z"
         },
         {
-          "title": "Morgan Lewis Represents The New York Times Company in Letterboxd Acquisition",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcDA0Y2h1Z2tPclhUSWhzbldVZFF4MGREUVVLNHB0QkZXN0p4STV5eWtRbTUtUk5OZDA0NzkwV25xbGFqbDNOaWxEeWZxaHNPYk4tMzVreVIwY09GSmVEb0JGNWkxN2R1YWNtYm5WR3NjbUxyekU5XzQwX29LMjZia29CeE1yWWRtOUtOV3NFSU1sM3ZIOTdnTUNiYXI1d3BhWnVfODBULXNRUEM0MDlxbW9jRk5QZm9P?oc=5",
-          "source": "Morgan Lewis",
-          "date": "2026-12-07T19:55:06.000Z"
+          "title": "The New York Times Co. to buy Letterboxd for $330 million",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSFdYdnJKOUV1S0k3bURUQ0F1aS0tZ204bWQ0SU1oNXd4YkV4Znh2Y3d4VFhNWFhNMjg3aEhSSm9jTWVCZXJZMGl0REZzNnI2VlVuTXQ4SlRjLUo5WXBtRXZ4S05wZEIyMFlyS2ZBaGhqSVlpUllRVGhtNWtNcUMxSktVLVFBYW0wNkFFaHBsVnpQNUJ4Q2FXM0lWd0VVbGJGblkyUHZGSTZSVm9ERl8yUQ?oc=5",
+          "source": "The Post",
+          "date": "2026-12-14T15:26:00.000Z"
         },
         {
-          "title": "Letterboxd's founders started it as a side project. Now the New York Times is paying $330 million",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlhPbWk4R2tBTXA1YnJwZjFXc1FkLUJ5bHk3bXZRVnEzaWgxVldLUzVlc3YxbTRGSTBsbXN4c0dyeWxUYzlEdzBhY3NETzR6MGhSelg3bW12cGZQbVoyanNRdzVtbGsxc0xlOG1tWWtSOGFQQ3FvNE1vajVmRDdYLUF2MkhqY3JvN1U0?oc=5",
-          "source": "Fortune",
-          "date": "2026-12-07T19:13:00.000Z"
+          "title": "Weekly Recap: New York Times agrees to buy Letterboxd and sues SpaceXSI over Grok",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY1B3WXNKOXViQmMtVXZRY2tQWWlrNHc4eG43OGhDM3gxbmRhQ2N6R0ZRdTF4NnJ6cG43Tjg2R0hUSWpCTnNaYmNjNEY3Vy1KTUl3SktEeVp4M1hXWWJ3ZmpPT1gyenQ3ZTI2TWNRQUVzTEkxdlJiUlpXZnNtNkpWTTVSTTU4VnJxVGZZMGFkdnBzeElFMjZicmtJUm1wSDl2b1A3TUh5TE44cTl3NXpjcVN4UVBmLWFCY2g3eHlROHlzQmhNSU9qWUxVUE5GeGd0SFF1cTBySDQ5dw?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-14T11:00:00.000Z"
         },
         {
-          "title": "Victoria company to sell stake in Letterboxd to New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONWU1dTJCREVrWEJTZ3JQTTBsQkhmZXI2aEkwTWpuYVRTNUFOX0lDcHBiN19ZWmRyRFI0LVd3TS1xb1k2azBDSTRMbWkzSm9vUDZmeV92VGlzaVlLNy00M3FwMFc4ZGp6Q1lhakJ1NHRFWmpvalRCNkx1YXhHYTNDN29CSnFtRVV6Y1dvNC1wV3pmbGtzTURNM1BnaDFtTFlXZ05lMmdEbVdDbzVXUURZ?oc=5",
-          "source": "Times Colonist",
-          "date": "2026-12-07T19:00:00.000Z"
+          "title": "The New York Times is buying Letterboxd: What it means for users – News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFBIMUt2U0lhWHhkWmFQekFmN3Btb2dTb01GLXFkQUlzZ1FiNmVRaFlVNFUwZ3NfMHNCaVNNN0RmVVVVTmZTTjdiVjBHM1BOcXFUd0JrOFJUYmlTOF9wYVkyUTJvUklkZWx5ck5uUmozLVZOZjlRbWhLZzhBRXZSSjdWZHRmLVM4VjhiYmtMQmpzREF6M1V5bkpaMGNCbFV6NWc?oc=5",
+          "source": "OutNow",
+          "date": "2026-12-13T10:30:00.000Z"
         },
         {
-          "title": "With Letterboxd, the New York Times Is Betting $330 Million on Community | Analysis",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR0l0TldfUlFiMXZYa0M3YUkxc1FFV2dtUFlRWEJFbWxsRC1GNjVhdy1ncVhMSzllbGExMldOYmJ3d0pnQlY3eVJKLTlVM0hScmNOVFp3c1VaX1gySEU1cGVSaTYtOGxvWmlqQ1RMbXRUZ25lQmxST0s0Uy1Lc21ycWFpXzBXS3c0T0E?oc=5",
-          "source": "Yahoo Finance UK",
-          "date": "2026-12-07T18:58:58.000Z"
+          "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZVRUdFZfOFBGX0RBS0FrcV95bzlOZW5WSGFBOS1iM2F3YzZ5aFVvTmR4TUFGVEpYbTIydjVhSDU0azlUMTFBaS0xWWdPUGdCTVlkRHYtdW9YRTYtbFF4WXJBcGtrOC02Vm13QWhUeGF1MTFZenM0LWs3TENta3JnUFgycTIxRlctM3Y0X0VaaXIzUC15djNiX3NKT1k?oc=5",
+          "source": "CineD",
+          "date": "2026-12-12T20:56:29.000Z"
         }
       ]
     }
@@ -107,12 +88,12 @@
   "price": {
     "symbol": "TINY.TO",
     "from": 6.3,
-    "fromDate": "2026-11-27",
-    "to": 6.3,
-    "toDate": "2026-12-07",
-    "live": true,
-    "changePct": 0,
+    "fromDate": "2026-12-07",
+    "to": 6.2,
+    "toDate": "2026-12-14",
+    "live": false,
+    "changePct": -1.6,
     "src": "https://finance.yahoo.com/quote/TINY.TO/history/"
   },
-  "summary": "1 new Tiny release, 10 new headlines across 4 companies"
+  "summary": "10 new headlines across 2 companies, share price -1.6%"
 }

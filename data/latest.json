@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-07T20:46:31.744Z",
-  "snapshotDate": "2026-12-07",
+  "fetchedAt": "2026-12-15T11:16:53.919Z",
+  "snapshotDate": "2026-12-15",
   "requests": 10,
   "errors": [],
   "price": {
     "symbol": "TINY.TO",
     "currency": "CAD",
-    "close": 6.3,
-    "closeDate": "2026-12-07",
-    "live": true,
-    "prevClose": 6.4,
-    "prevDate": "2026-11-30",
-    "changePct": -1.6,
+    "close": 6.2,
+    "closeDate": "2026-12-14",
+    "live": false,
+    "prevClose": 6,
+    "prevDate": "2026-12-07",
+    "changePct": 3.3,
     "src": "https://finance.yahoo.com/quote/TINY.TO/history/"
   },
   "releases": [
@@ -21,7 +21,7 @@
       "source": "Tiny press release",
       "date": "2026-12-07T13:00:00.000Z",
       "official": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Tiny Reports Q3 2026 Results",
@@ -103,41 +103,39 @@
       "stale": false,
       "items": [
         {
-          "title": "Tiny Announces Agreement to Sell Letterboxd to The New York Times for C$471 Million",
-          "url": "https://www.newsfilecorp.com/release/327432/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million",
-          "source": "Tiny press release",
-          "date": "2026-12-07T13:00:00.000Z",
-          "official": true,
+          "title": "S&P/TSX Composite Spotlight: Tiny Draws Investor Attention as Key Catalysts Approach (TSX:TINY)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2kydDdJNDhuRFlyNjEyNE1Rc2xpc2FMVmw2WjVBbEg1SGswUjRQbDFSVEdicnNXTk1iZ0ItNmU2U1o2ZlRiWDVkTUhCU3JvSVRrOFZYS0xOMXRSYm9yMnQzakVidTdmejFfaHlrVU5xTGQ1bUFXbHBxYWpDeXM5enBJeE1EMW1UUEJJY0pERF9QUEFPRmxVUmNvMGJlZENLNGtfUndEY3hkSFFTVEJFaXRKWGtfZXRISFZUa3RrV1dvdw?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-14T16:41:00.000Z",
           "isNew": true
         },
         {
-          "title": "Tiny Ltd. sells Letterboxd to New York Times for $330M",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGxwbDBuWGsxWVhPdGs0R0xnVUxqRUdoNTI5c18yUmlCRU0xbzFHRlowTm56R1NhZmZRWUhUbHNEUmxnaE44WV9KRDBmQ0JiX1JlOUZ6QjZ6Y3VNSkhUTTNPSnp1MjIzdERDN3B5ejA3TnM1SnFoWkY1S3dBb0VjOEwxQzVRV0tsVjAyVDFSZXdUZl9sbnpWNG5xUHdFV0ZMeEgtb21FcU5oTmFIdGRSTXlidw?oc=5",
-          "source": "Investing.com Canada",
-          "date": "2026-12-07T13:50:17.000Z",
+          "title": "Tiny Ltd. (TSX:TINY) Agrees to Transfer Letterboxd to a Major U.S. Media Company",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDZKTDVqUTBxb3R4b0NKNWRkc1RXOGdPanl5RFRKWXFyelhabGVmTVR1Sl9Yd1Q2NDlPQnZJaS1tNmRrN2M2RFZlUktIdWRlMUNTTk1jNVU3UWpfY1JneUc1VUxISXI5ZHpFcXk0NmN1NkRPLWtGTjM3dDFKdnE0b09mYS1MVzZ2bk8yVXFqakRHUTJnTDJSaHZROUtEdlBfUjJVd1RUbmNOd2pGUHk2anZJQm9qRFhVUkVhUg?oc=5",
+          "source": "Kalkine Media",
+          "date": "2026-12-13T21:44:00.000Z",
           "isNew": true
         },
         {
-          "title": "Tiny Ltd. (TINY) Expects About C$110M From Letterboxd Sale",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1Y5YWpPVHFWVnpOMTI5NU9TQ2p2LTBSYlVIekcwM3J3dFlwd21DWUQ5Y0JBNDlQWUFscmRYV2RMWTlIa2ZpM1lIbDh2c0xwM3dCU1ZfNGZyMnBNVEFMZFN0WVB3RDZMa0I4bUp0NGlRQjhNT3JEbzdkZ3E5bnk5clRvVlBwcXY1U1FJYjZ5VlFGOUNyeEhXNjMzMV95Ny1Ta1R1alVnWlB6TlNBaDJSeVlQck1ZTDZ4?oc=5",
-          "source": "TradingView",
-          "date": "2026-12-07T13:00:00.000Z",
+          "title": "Letterboxd sale a boon to Tiny (TSX:TINY), this analyst says",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcl9uMlEzU0J5Qm5GWExnWGIwOEdUNm15VkNueXVkeWhURWE3STM1dGRWMy1HYnYzejZ2SU9TTHl3Y1FTWVhqbDhIMWdLU2hTNHBXRzBrT1NwS3FRd2VXbGZucmdlSnpSc0N4ZjZrTGdNM3A1ejdBYmtCXzZxTzlvUHF4MDlFNmdJTVFoeXVUdXhlYkhYTFFEYlk3QQ?oc=5",
+          "source": "Cantech Letter",
+          "date": "2026-12-11T16:49:43.000Z",
           "isNew": true
         },
         {
-          "title": "New York Times in exclusive acquisition talks with Tiny Fund for 330 million US Dollars acquisition of Letterboxd.",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWNydHZyMjA0aExXVDhwR2Zkb3pXV2R1dE9jN1UwTXg3Xzc4alZ2LWZHWWk0V1hzNjVHc1RzdHN6ZDZrcTRjbFpHdTM0UDNUYWZ3cW0yaU91T0xfaWVzaE8yNEFPX1VMTkl4Y2ZGRHlvRExkdEVTbnBzdUZGNU15Y2FLV3pzTDRnODRKNENkalQ5SF9GZjY0enJMcVUtSUhYbi1lclNiTUNQNEduaHJjbTRWb0dIRDg1WkhjcHVfT1kxREtVc3VqV2hLQ2NkcmtKTUE0cG9uS3BpUU0?oc=5",
-          "source": "BeBeez International",
-          "date": "2026-11-12T08:00:00.000Z",
-          "isNew": false
+          "title": "Tiny Ltd. (TSX:TINY) Agrees to Sale of Letterboxd to The New York Times for C$471 Million",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGI2SVpYMTF6M3RvWnBxQ0E0dl9tTHZja2ZrbWtLb1dKZTE5ampyX1ZlVlctcjN0T0R2MG1pLVY3OFB3VTRtQzFOY2pvWmlWenVQSFYxdkU3cENqcDU4bnRNWXU3bE9DOExDMEpnV3N4N3l0U2J1VlNvSmhXaDVmTmgwdDhRbDJBa2xHbzlfVmJUSVhyN2NjUVpjSDVpNnJRdzY4aml1SWRqT1dzb0o0Y2t4TjRlRWJsWE5n?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-11T13:09:00.000Z",
+          "isNew": true
         },
         {
-          "title": "Tiny Reports Q3 2026 Results",
-          "url": "https://www.newsfilecorp.com/release/322590/Tiny-Reports-Q3-2026-Results",
-          "source": "Tiny press release",
-          "date": "2026-11-05T12:13:00.000Z",
-          "official": true,
-          "isNew": false
+          "title": "Tiny Ltd. (TSX:TINY) Set for Large Payout From Letterboxd Sale to NYT",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWZyZm40cUlfVWdkdk91cDlNLUd4V1VPNmRXcjBVc2JhcGlVaEJrakNJajFMS0oxVXRURExjRG5UOGxtWk9COEtWRWVuazBXaHBmOUZNM1g5b252aXZBTkdDeXlKcFVlY3l4ZlNDeW1HbnpDUEtOR3dDdGhaMmE5dmZwNE9FM21Zbmg4WUJYazZzbXR0c3lFZS1mcjVHYm5XQl9CSnI3ajM5X2lwdllDeHcwTnM?oc=5",
+          "source": "Kalkine Media",
+          "date": "2026-12-10T11:36:00.000Z",
+          "isNew": true
         }
       ]
     },
@@ -175,18 +173,11 @@
       "stale": false,
       "items": [
         {
-          "title": "Algoriddim's djay Pro 6 Lands Two Star DJs as Serato Faces Defections",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iTWlOOUZxcWVBRDUydWFKWTVTY29POGhLTHBTeEs5aVEwdUVzMG1rY2FIZU1LTTVHVTlIRHRLa0pxZWI2aFhNb01kaWk2MnNWV1ExQi1pMkYwYVBGc0cweGdsZm9LQ0lneGtuRWZGWVhEcERSRlE?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-02T22:25:00.000Z",
-          "isNew": true
-        },
-        {
           "title": "Two of the world's top DJs leave Serato for djay Pro 6",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjgwZ0hJd1NiVkNDVXJaUzVVTkFRWTdXYloxWWlDZmp1Y04tb1lFUjNYR0Y1MTFPQk9XbXk5NG5rMko5X1BBTHpqMmFjVzJ0dTdaR0JobzNLQmFZak9oSzl4Y2UyR1VkV09aenRiMHVYS3FpVFRDV0hTQ2RJbGVwVl92Y2kzelpsZ3RQOUxCYjExaDVfR055RURVanljd0NM?oc=5",
           "source": "Notebookcheck",
-          "date": "2026-12-02T21:54:00.000Z",
-          "isNew": true
+          "date": "2026-12-02T08:00:00.000Z",
+          "isNew": false
         },
         {
           "title": "Championing Creators: Serato opens SoundSpace in Arts District",
@@ -196,17 +187,24 @@
           "isNew": false
         },
         {
-          "title": "GoCritic! Interview: Nespy5Euros • Co-founder of Serato Animato",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YU0VwQkJHblpHX216UmJBVURnUDFZOFplUWFTa2JMQzVQQ2VBeW5YSTQwZzRRNDlSbXVObWFCMDZRejUxZG9sSWN4MDd3TDg?oc=5",
-          "source": "Cineuropa",
-          "date": "2026-11-26T09:11:10.000Z",
+          "title": "Serato Opens SoundSpace In Los Angeles, A Creative Playground For DJs, Producers And Artists",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZko2eXNRV2hHLV92amtqUVdxbWlBWWRnNE9EdjkwcVdyWWE0UGhnajFSa2JvZExaS213bDFNS3pvV1ppWloxcWVXNFRDclZ4UXFrZ0pTLTc1cUs4WnlEcDF3MVVENzE2MlFJc21RWnMtT0hIVm0wUGZTN1VIdTlPN2J5OG9vZXFQaEFlRGRyLW9iNEV5N3hTSHNLNzRXY0gzN2drNi1aS3ZQVzhGU1hlNVJhUjV2bzVVVTNoWHdQTlBFZjd6Y2NJVlJFbm8?oc=5",
+          "source": "That Eric Alper",
+          "date": "2026-11-27T02:31:31.000Z",
           "isNew": false
         },
         {
           "title": "Serato opens new Los Angeles HQ where DJs can try out the newest gear on a state-of-the-art sound system",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Da191WFYtc3UwTGhWdU52Zkk2dDI1YXdVWHJyZlhCODVqdUJMV1JmWHZISmEzaFlvaXJ1TDR4R25OOFktUUFkY2ppS0J2WUp6WW9LeFNObFg0Qjd3WmpN?oc=5",
           "source": "MusicTech",
-          "date": "2026-11-20T04:27:19.000Z",
+          "date": "2026-11-20T20:34:59.000Z",
+          "isNew": false
+        },
+        {
+          "title": "Serato launches SoundSpace headquarters in Los Angeles",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWQ1MUhFZnZyUVhweDRuNlJQVE80THFPdlNYcktOZ05XNFlvUGRPU1dleUNOY19SSTRaeE1YcVB0d0duVUsxNHJldHpvN1NsdEpmWTFkR2hEdXRHeDBHZjZMVTQ3ZURjeG5Fd21rdzJnNHJndU9xS1RnQi1BaG5Vc0FwQ3VYVzFiZzFLMw?oc=5",
+          "source": "Electronic Groove",
+          "date": "2026-11-19T08:00:00.000Z",
           "isNew": false
         }
       ]
@@ -238,17 +236,17 @@
           "isNew": false
         },
         {
+          "title": "WeCommerce closes $33.7 million bought deal financing to acquire more Shopify ecosystem companies",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRElYSkdiWTlQRUhaWlVqWENYZ0dJb01jalU4bU5KTmJYb0ZDNktvUy1ITkwzY19UZUNDa0dSelV5b1hKQXVkempDX0p2a0VfRi1ocnBuTHdRWm5adklfdDNGeklYazAzSllLZTdwVy1UT2VaS0Vld2RiWktmakNiQkk0RXNGSnl2S2FPbXdUT0JodDBKWXgwY2NORWMzT0NXRXNZemhwMC1GZEVzV0NqbGFteUdCQ3Rn?oc=5",
+          "source": "BetaKit",
+          "date": "2021-07-08T07:00:00.000Z",
+          "isNew": false
+        },
+        {
           "title": "WeCommerce Announces Closing of Acquisition of Stamped",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ2k2b1BUQlpVNk5iQ1NuVHltcVZvN3o5dmhObzJ3cmxMRkw3MTcyOW1FZEwtQm9RaVZRbk50Y0ZNR25mNWNRYXYtYXZhMFBlOVN4QXp2b2dLSUNMdFBTZVN2UUszZU9aSFdyVUdaYnFvRXk5ZXFrcW5VZ0FqMkIzVzVKNXNzUGI1WWxnQTZOMUhQa2pNLWhpOURKQ3pPbUhVU1ZyRVJZX25UeTNvcl91aA?oc=5",
           "source": "Business Wire",
           "date": "2021-04-06T07:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Shopify app consolidator WeCommerce snaps up Singapore startup for US$110-million",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVnU1UFBESFBfbXNYcGpuSzdBS0c2cnEzMlRrdnNnYTFWRzFUMXA2aEJlVVppaDNucG5ITTR1NnA5cmR3bWZXWl9MZGRCTXRVa21hUUZZczN4QzFKZnd4T0xrRXg0cmlUTE4tSFB4MWc4c2htV1oxSG5zemVlRkw5STNXUlliT1c2ZTBGZGowSXFVUzJMUWpLNjdQUjJja0tCdnRIcmxmZndDZDdjc1UzM0h2dGhEZDg?oc=5",
-          "source": "The Globe and Mail",
-          "date": "2021-03-05T08:00:00.000Z",
           "isNew": false
         }
       ]
@@ -267,8 +265,8 @@
         },
         {
           "title": "Tiny Completes Acquisition of Oso Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWU85VkcxSUVvVGppd3BfOWVHZFo5dUpkTjZNWWFIQlJsaEZVcE5POXRmOFdQSUJQd1pKUDJadEQ4c1N0QkFjb0E5QXY0RXhzOHFfNHMzWFNwUS02NFpreGJxZ3R1eUs4ZmxqM0hOeld3cHV2c1JETjFIcHhvakUwVXZCMVpfbGRQRFQ4?oc=5",
-          "source": "TMX Newsfile",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWdKdHhkOWJtTkhjV3lVRUM4eEU3NEVYN01ZLW0tVURJXy14OHNHZll0WkM4WURPd085WlhQOEVKSGdfZ0JsaU9FcGE0Skg4SlAwY3NkRnlKdnpBOGdoVjBEeUlNYjVDekw3TEQzWGtBR3pjbV9UUHdjc18yQXFpemJVMk9HdFcwVXJxRkFhTFYyWGlzZEppQWROODZfZw?oc=5",
+          "source": "Yahoo Finance",
           "date": "2026-10-06T07:00:00.000Z",
           "isNew": false
         },
@@ -294,13 +292,6 @@
           "isNew": false
         },
         {
-          "title": "Top Design Platform Dribbble Acquires Prominent Font Marketplace Fontspring",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOVB1QXZVMlpqdDBiQ24zZUg3d05tY1J5OTB6azZ3c1dtVXJVLWE0STktUHpMSFhMVWNxMFdNeGs0cGV4YlhqSEV0ajF2WWY5MzZGWXMxWnVoZVQ5d3BEblpySkluOHJoNFFybnhSRVhOdnN6di1BcWE4WkhKVGlwcEUtTERBRU9ZbFJFcnhtYjJocmIwSDVHcW1jRy1RTUVoOXlqczFFUUxGWWJ5WWpUbVJ2X0lKeVpSS21wMEJqN1BmeWdXUjRKOUdsS2s?oc=5",
-          "source": "Business Wire",
-          "date": "2022-02-01T08:00:00.000Z",
-          "isNew": false
-        },
-        {
           "title": "You Can Now Apply for a Designer Account on Dribbble",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFaEd4amYzVVFTN3VLZ2pSVlI4WnNZN2IzZEpvYUZySHJtUUF2WTljcWdwQXN6SnFZNHg2ZWtmaGI5QWQtbUNYTGtUbWNjbDMxT09aRWl1bkw3Q3VDZnpjalg2dXJ2YW9jbGxuUTdvcw?oc=5",
           "source": "MakeUseOf",
@@ -317,8 +308,15 @@
         {
           "title": "Top Design Platform Dribbble Announces Acquisition of Top Design Marketplace Creative Market",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNmoySFp6SndXWUVtbkxJWllXMFAtWFVPYkR2VnRaaG1Jem1XcUtWWjBZRkN6RXVBTktmLVd2bHFkbXBtdlFiSWdXdzVQclQ2d1djRG1FV1VXUTNhd3RHS2FXSkxMVC1Jd0ZGUnJWYUdyajdKVVJ4aVA2NDNMSk44bkotRnZYc0xMVEhnUlhreU1reFFfY0FCTngxbkVnbHhyYmZHOTJn?oc=5",
-          "source": "newswire.com",
+          "source": "www.newswire.com",
           "date": "2020-04-30T07:00:00.000Z",
+          "isNew": false
+        },
+        {
+          "title": "Dribbble’s CEO accused of suspending an artist’s account for criticizing the site’s changes",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR1hZcUgtc3hOLUVHVW5FNXdnZFQ2VU1ScjFDUDBrd3NUNzhJbFBXZEpUNDAxdnZ3aW1YRUVhNFpvZjVUblBKbXU5ZWFpZWNoT3FtLVNNMzM5ekJ1V0NGN0ZiUHRPSFNhbHlqbzBRSFRQckFZLU1fMjE0M1J3WThtSjJMeGVIa0s0UU42QjhOZXlLNU9aRl8wTnFoV2daMmJlZXlIbUIwbw?oc=5",
+          "source": "The Verge",
+          "date": "2019-06-26T07:00:00.000Z",
           "isNew": false
         }
       ]
@@ -332,8 +330,22 @@
           "title": "Creative Market Brings Design Asset Discovery to Claude and ChatGPT",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTJjR0h4TFZ5ajBCdDZLQkxmWkxKUDYzdWdLRkNWd2FOcWhmNVM4SmJvSEZnbWgzVEsxLVM5Vy1Fc193R2tfdXBLVDZHTlhqa2NRNXBCd1FZT2pvR2tzWk52Y3NkWU9jMXM2QkdVYUx0dWxYaThTWUxPN1V4SFVkY3piZXZuT0d2ZWFDY1p4OHdDc2t4ZkpRVXpuTUZuRjBY?oc=5",
           "source": "Yahoo Finance",
-          "date": "2026-12-04T14:55:00.000Z",
-          "isNew": true
+          "date": "2026-12-04T08:00:00.000Z",
+          "isNew": false
+        },
+        {
+          "title": "Taboan Creative Market reminds us that artists deserve more",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONlNYUmxaTWREcE1Nd3BMSXh2bnhxTnBMcUdvNlAzeGlRZG5XMnFCTldfMU5aRDlfZWtjMlVuaWtlMF8xejgtbDlVenRnT0ZoM2kwd0dtcDJCa0g0V2xRTFdzSkpzbTA4ZnpFUXA0RkZPS0lCMXNsWnRmUmRnRjBBTUFpdGFWNDRkTnZaNnI1TjB3dFZLZmlEd2FJZWt2dw?oc=5",
+          "source": "Daily Guardian",
+          "date": "2026-10-14T07:00:00.000Z",
+          "isNew": false
+        },
+        {
+          "title": "Milan Loves Seoul 2026 Connects Italian Fashion with Korea’s Growing Creative Market",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWXpuMDlfc2tHX2VDd2ZuZms1R3VwUWxRMzE2ek55VFF3NjV3Z2RmR3lVSHd2MnFqak5sNkZaN0w4b0hrVlRGRmVDWHRVNWZaSEFlX0IwckIxVGNDLU90cmRncDNFeWRMdWw2X2k0TDFGZzdaVEZQZllvUXVYTEM0WDM4SjRyTTVFQ1FJTWJxbjVCY2Uwck5OYWR3di0xRk9iVmtGbWdXSnI?oc=5",
+          "source": "kpoppost",
+          "date": "2026-10-07T07:00:00.000Z",
+          "isNew": false
         },
         {
           "title": "Creative Market Introduces Meadow Mist as its Color of the Season",
@@ -343,24 +355,10 @@
           "isNew": false
         },
         {
-          "title": "The Future of Design: Creative Market Releases 2026 Trend Forecast",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0VJWmp1ejFwTWtrWWRMZGY2d2VNcHU2VFJBWHZQQnFKa0k0My12aHctaVJmVkw2Z2x6SkE4OWFsWHJlTTV2MlVOelJlOFRoQW1EbklOcDhLY3FNSm1MaXNJdmRUdmlDRnRmS3k5cDVQNnhUXy1YRUpTVmdza3J5Njh1a016cmtMOGFZUEQ2SXp6ZWJZVzh4dG1ueFVpd2R4MzlPdU9Sbw?oc=5",
-          "source": "Newswire",
-          "date": "2026-02-17T08:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Noomi Creative Market: the shop to create bespoke costume jewelry in the Marais",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZUM5QWgzR3dPMGo2Nkd1ZWRPN0RFMnE5VHU2MjhDY2lHMkNxRVZzaGVpMjFYdFVnX3c5UDRGWHlydDVGZi1sWnVwOEZzVDgtU3hfck5STjloaHVXclRjM3NMTHFVaE9BemFQcElnUjVVeTJReHF3Z1QyX2tkZ25tSkpaamVMOE0tR2JUb19na1Z0LWptbHpTWndQLVFHQzBJYmc4am5iTER1LTFuY21Vdy1IblV1WVFuMGZLRlFHZlI3UlpZODE2NklDeGFSYUdjTS16YmYxMEE2NUJTbHp6SVNYRE5UTkt1TTVzNDNpZVR0WkZsT1pWMUVWcTRSR3ZkUEJyWG1GaUszQQ?oc=5",
-          "source": "Sortir à Paris",
-          "date": "2025-12-06T08:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Africa Creative Market 2025: Showcasing Africa's creative excellence and global partnerships",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3hFMTJUN3hiRUtxMzlKWWRxZzNOZk4tN2VOVlViVjV6THBoczJIXzdZR190VkNvNkJ0NlBLZ09BeGdJZDdPV0czQS1IX2VzTGs0cnBUcTJfcXhpRE9XaHRXb1Y5MjBKdHhEbkdlVDkzdkpZaFBpR1EtUE5wdkk2cUZBOTZ0TzFMcTZ6QndtWVJMeU1CWTFqNkFiRXI2MHpLTmNwVXNiajJ3TDc1WFNZelVsMzhHaVZZaE54TzhNUy1DNUktMDY5d212ZXBQY0ZL?oc=5",
-          "source": "Business News Nigeria",
-          "date": "2025-11-22T08:00:00.000Z",
+          "title": "Dubai: Ramadan Nights Programmes Unveiled, Featuring Creative Markets, Workshops & More!",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkt6NHY5UDJwazZOVDM1OTN5Ynd5M09RZjhadXJxRzNoOGZMc0pnN3lmZDlQUnVfVlpDR244ME9uTkVQaGZKelF4a0RJdnhkV21VTmFjZk1KZTJZazcyTmVtOGtyRXZFam05VHhCNUFHeWVsSWRJbGdRZ01OMjhmU2Y2YjlRWnotUWxxNm9wUGJSQ1ZzZUR3dVlRQUNhUTk1M204NjRERjF0YTJNbzRsWGxEbGpWS2ZndVdRVWFOWkk2TUNNLUsyU0V30gHPAUFVX3lxTFBibzVKaDBoaU9sWlk2cWVGX1EyS0dKVVlDUmpQYWh2dUhzVERvdjRubUltZG9ucGNidHQ2WXMtekh0dlJ3aHljUThmQVkzOVRzX3RUSUVMWGhVYW9sSXR4MFhldHcwSmpMM2pXR0Z2cGJXOVhOMHRrNHoxVVRZZlZjWDFJSUZKdnhGSHB4OEdRM0hsbThOUldqVEkxZzdJUk9KRGlrNTU0ejlaWXBTTkRIdnFUQmxBalYtX3FpUFlNdDJ0RWc3b2wxWUQtN3ZvTQ?oc=5",
+          "source": "Curly Tales",
+          "date": "2026-02-20T08:00:00.000Z",
           "isNew": false
         }
       ]
@@ -371,38 +369,38 @@
       "stale": false,
       "items": [
         {
-          "title": "New York Times to buy film site Letterboxd for $330 million",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXdMVGwwdHhaa0xZU1pNWDlxcktYeU14emp2YWtTME40bWFRZHZpYW9GbW1wZm03NzlRcWhFUU1Md0h4RlhEeERVaHNqV1VhcW95MWh4X19nbWdEV2FYanNXa01kenZXc0ZUdzBaMXozU1Q5ekhOWWxlakV6cGZwaTBB?oc=5",
-          "source": "PPC Land",
-          "date": "2026-12-07T20:15:15.000Z",
+          "title": "A fan’s ode to Letterboxd, New Zealand’s greatest modern cultural export",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5",
+          "source": "The Spinoff",
+          "date": "2026-12-15T01:48:48.000Z",
           "isNew": true
         },
         {
-          "title": "Morgan Lewis Represents The New York Times Company in Letterboxd Acquisition",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcDA0Y2h1Z2tPclhUSWhzbldVZFF4MGREUVVLNHB0QkZXN0p4STV5eWtRbTUtUk5OZDA0NzkwV25xbGFqbDNOaWxEeWZxaHNPYk4tMzVreVIwY09GSmVEb0JGNWkxN2R1YWNtYm5WR3NjbUxyekU5XzQwX29LMjZia29CeE1yWWRtOUtOV3NFSU1sM3ZIOTdnTUNiYXI1d3BhWnVfODBULXNRUEM0MDlxbW9jRk5QZm9P?oc=5",
-          "source": "Morgan Lewis",
-          "date": "2026-12-07T19:55:06.000Z",
+          "title": "The New York Times Co. to buy Letterboxd for $330 million",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSFdYdnJKOUV1S0k3bURUQ0F1aS0tZ204bWQ0SU1oNXd4YkV4Znh2Y3d4VFhNWFhNMjg3aEhSSm9jTWVCZXJZMGl0REZzNnI2VlVuTXQ4SlRjLUo5WXBtRXZ4S05wZEIyMFlyS2ZBaGhqSVlpUllRVGhtNWtNcUMxSktVLVFBYW0wNkFFaHBsVnpQNUJ4Q2FXM0lWd0VVbGJGblkyUHZGSTZSVm9ERl8yUQ?oc=5",
+          "source": "The Post",
+          "date": "2026-12-14T15:26:00.000Z",
           "isNew": true
         },
         {
-          "title": "Letterboxd's founders started it as a side project. Now the New York Times is paying $330 million",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlhPbWk4R2tBTXA1YnJwZjFXc1FkLUJ5bHk3bXZRVnEzaWgxVldLUzVlc3YxbTRGSTBsbXN4c0dyeWxUYzlEdzBhY3NETzR6MGhSelg3bW12cGZQbVoyanNRdzVtbGsxc0xlOG1tWWtSOGFQQ3FvNE1vajVmRDdYLUF2MkhqY3JvN1U0?oc=5",
-          "source": "Fortune",
-          "date": "2026-12-07T19:13:00.000Z",
+          "title": "Weekly Recap: New York Times agrees to buy Letterboxd and sues SpaceXSI over Grok",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY1B3WXNKOXViQmMtVXZRY2tQWWlrNHc4eG43OGhDM3gxbmRhQ2N6R0ZRdTF4NnJ6cG43Tjg2R0hUSWpCTnNaYmNjNEY3Vy1KTUl3SktEeVp4M1hXWWJ3ZmpPT1gyenQ3ZTI2TWNRQUVzTEkxdlJiUlpXZnNtNkpWTTVSTTU4VnJxVGZZMGFkdnBzeElFMjZicmtJUm1wSDl2b1A3TUh5TE44cTl3NXpjcVN4UVBmLWFCY2g3eHlROHlzQmhNSU9qWUxVUE5GeGd0SFF1cTBySDQ5dw?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-14T11:00:00.000Z",
           "isNew": true
         },
         {
-          "title": "Victoria company to sell stake in Letterboxd to New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONWU1dTJCREVrWEJTZ3JQTTBsQkhmZXI2aEkwTWpuYVRTNUFOX0lDcHBiN19ZWmRyRFI0LVd3TS1xb1k2azBDSTRMbWkzSm9vUDZmeV92VGlzaVlLNy00M3FwMFc4ZGp6Q1lhakJ1NHRFWmpvalRCNkx1YXhHYTNDN29CSnFtRVV6Y1dvNC1wV3pmbGtzTURNM1BnaDFtTFlXZ05lMmdEbVdDbzVXUURZ?oc=5",
-          "source": "Times Colonist",
-          "date": "2026-12-07T19:00:00.000Z",
+          "title": "The New York Times is buying Letterboxd: What it means for users – News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFBIMUt2U0lhWHhkWmFQekFmN3Btb2dTb01GLXFkQUlzZ1FiNmVRaFlVNFUwZ3NfMHNCaVNNN0RmVVVVTmZTTjdiVjBHM1BOcXFUd0JrOFJUYmlTOF9wYVkyUTJvUklkZWx5ck5uUmozLVZOZjlRbWhLZzhBRXZSSjdWZHRmLVM4VjhiYmtMQmpzREF6M1V5bkpaMGNCbFV6NWc?oc=5",
+          "source": "OutNow",
+          "date": "2026-12-13T10:30:00.000Z",
           "isNew": true
         },
         {
-          "title": "With Letterboxd, the New York Times Is Betting $330 Million on Community | Analysis",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR0l0TldfUlFiMXZYa0M3YUkxc1FFV2dtUFlRWEJFbWxsRC1GNjVhdy1ncVhMSzllbGExMldOYmJ3d0pnQlY3eVJKLTlVM0hScmNOVFp3c1VaX1gySEU1cGVSaTYtOGxvWmlqQ1RMbXRUZ25lQmxST0s0Uy1Lc21ycWFpXzBXS3c0T0E?oc=5",
-          "source": "Yahoo Finance UK",
-          "date": "2026-12-07T18:58:58.000Z",
+          "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZVRUdFZfOFBGX0RBS0FrcV95bzlOZW5WSGFBOS1iM2F3YzZ5aFVvTmR4TUFGVEpYbTIydjVhSDU0azlUMTFBaS0xWWdPUGdCTVlkRHYtdW9YRTYtbFF4WXJBcGtrOC02Vm13QWhUeGF1MTFZenM0LWs3TENta3JnUFgycTIxRlctM3Y0X0VaaXIzUC15djNiX3NKT1k?oc=5",
+          "source": "CineD",
+          "date": "2026-12-12T20:56:29.000Z",
           "isNew": true
         }
       ]
