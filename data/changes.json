@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T11:16:54.547Z",
+  "generatedAt": "2026-12-21T21:58:34.743Z",
   "from": {
-    "date": "2026-12-07",
-    "fetchedAt": "2026-12-07T20:46:31.744Z",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T11:16:53.919Z",
     "reconstructed": false
   },
   "to": {
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T11:16:53.919Z"
+    "date": "2026-12-21",
+    "fetchedAt": "2026-12-21T21:58:34.092Z"
   },
   "hasChanges": true,
   "releases": [],
@@ -17,34 +17,40 @@
       "name": "Tiny Ltd.",
       "items": [
         {
-          "title": "S&P/TSX Composite Spotlight: Tiny Draws Investor Attention as Key Catalysts Approach (TSX:TINY)",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2kydDdJNDhuRFlyNjEyNE1Rc2xpc2FMVmw2WjVBbEg1SGswUjRQbDFSVEdicnNXTk1iZ0ItNmU2U1o2ZlRiWDVkTUhCU3JvSVRrOFZYS0xOMXRSYm9yMnQzakVidTdmejFfaHlrVU5xTGQ1bUFXbHBxYWpDeXM5enBJeE1EMW1UUEJJY0pERF9QUEFPRmxVUmNvMGJlZENLNGtfUndEY3hkSFFTVEJFaXRKWGtfZXRISFZUa3RrV1dvdw?oc=5",
-          "source": "kalkine.ca",
-          "date": "2026-12-14T16:41:00.000Z"
+          "title": "Live Tiny Ltd. (TINY/CAD) Technical Analysis",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQNHE2eFJOOHZaLW5NQTdJbVRrRkdOVkJoT1BWbTVMVUcyODZKV1ZnLW81T3NvQ1A5YmdEWWpwa0E5b1pXSFctQ3lwQ3N0RGpDSUpLMjZQV185Xzd6a1IweFJuWnF3Y2F3ZzU1Q1ZaVQ?oc=5",
+          "source": "Traders Union",
+          "date": "2026-12-21T15:14:28.000Z"
         },
         {
-          "title": "Tiny Ltd. (TSX:TINY) Agrees to Transfer Letterboxd to a Major U.S. Media Company",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDZKTDVqUTBxb3R4b0NKNWRkc1RXOGdPanl5RFRKWXFyelhabGVmTVR1Sl9Yd1Q2NDlPQnZJaS1tNmRrN2M2RFZlUktIdWRlMUNTTk1jNVU3UWpfY1JneUc1VUxISXI5ZHpFcXk0NmN1NkRPLWtGTjM3dDFKdnE0b09mYS1MVzZ2bk8yVXFqakRHUTJnTDJSaHZROUtEdlBfUjJVd1RUbmNOd2pGUHk2anZJQm9qRFhVUkVhUg?oc=5",
+          "title": "Tiny (TSX:TINY) - Stock Analysis",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KT01UNkNLZENKaEdhRC0wcnk2eEtqTVRjcUl0dkp0aTBrV3Zja0w1Yjl3UzJDWTV0QkxuQi02NEt2OHBoUTR0Y05fdkhBSXduZGZVRDJGUm53WXZiMWdZSGctWmt6cWdBLUJrajN3?oc=5",
+          "source": "Simply Wall St",
+          "date": "2026-12-17T08:00:00.000Z"
+        },
+        {
+          "title": "Tiny Ltd. (TSX:TINY) Expands Its Reach Across Digital Markets",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2hWUDhNM2JUTllmQ3pOck5EQUJZYzF4ZzRaMUMtUE9jNEJKak1JMF9zRUJxbVRRdi1TQ21mSFVlcXQ3SGpBcHdRdFRsM3lmNXlKVmdyV2hMbmhPdnlNd0JHWnZ3VElSbC1rVEtjVTBZUE9BbW9aZEUyWHBDWTZkLTg3YUJFdU4zc2xscVRmQm4ycDFNN0doSHZ3N0FuSWZmSWk0?oc=5",
           "source": "Kalkine Media",
-          "date": "2026-12-13T21:44:00.000Z"
+          "date": "2026-12-15T22:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "serato",
+      "name": "Serato",
+      "items": [
+        {
+          "title": "Free openDJ imports Serato cues, loops and beatgrids",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1gyU2R0UFVHd1daZmEtQWlLdm5tU2NKZU5JdEp1TXd3M2x3WWFaWlNFa3ZJbkFXekNVelllQ3lzSjhFejQyZk1tUXh3N1o1ZG1ad3lhQl9fNmpfU204LVUybV83T0NQNUFYVVpYUGhMSXFTRE1CRFE4SHJqTnRsaU9SaWJjeVpKT2JMM1dDMExPdUk4SVhxeWZ1UzA?oc=5",
+          "source": "Notebookcheck",
+          "date": "2026-12-16T21:17:00.000Z"
         },
         {
-          "title": "Letterboxd sale a boon to Tiny (TSX:TINY), this analyst says",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcl9uMlEzU0J5Qm5GWExnWGIwOEdUNm15VkNueXVkeWhURWE3STM1dGRWMy1HYnYzejZ2SU9TTHl3Y1FTWVhqbDhIMWdLU2hTNHBXRzBrT1NwS3FRd2VXbGZucmdlSnpSc0N4ZjZrTGdNM3A1ejdBYmtCXzZxTzlvUHF4MDlFNmdJTVFoeXVUdXhlYkhYTFFEYlk3QQ?oc=5",
-          "source": "Cantech Letter",
-          "date": "2026-12-11T16:49:43.000Z"
-        },
-        {
-          "title": "Tiny Ltd. (TSX:TINY) Agrees to Sale of Letterboxd to The New York Times for C$471 Million",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGI2SVpYMTF6M3RvWnBxQ0E0dl9tTHZja2ZrbWtLb1dKZTE5ampyX1ZlVlctcjN0T0R2MG1pLVY3OFB3VTRtQzFOY2pvWmlWenVQSFYxdkU3cENqcDU4bnRNWXU3bE9DOExDMEpnV3N4N3l0U2J1VlNvSmhXaDVmTmgwdDhRbDJBa2xHbzlfVmJUSVhyN2NjUVpjSDVpNnJRdzY4aml1SWRqT1dzb0o0Y2t4TjRlRWJsWE5n?oc=5",
-          "source": "kalkine.ca",
-          "date": "2026-12-11T13:09:00.000Z"
-        },
-        {
-          "title": "Tiny Ltd. (TSX:TINY) Set for Large Payout From Letterboxd Sale to NYT",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWZyZm40cUlfVWdkdk91cDlNLUd4V1VPNmRXcjBVc2JhcGlVaEJrakNJajFMS0oxVXRURExjRG5UOGxtWk9COEtWRWVuazBXaHBmOUZNM1g5b252aXZBTkdDeXlKcFVlY3l4ZlNDeW1HbnpDUEtOR3dDdGhaMmE5dmZwNE9FM21Zbmg4WUJYazZzbXR0c3lFZS1mcjVHYm5XQl9CSnI3ajM5X2lwdllDeHcwTnM?oc=5",
-          "source": "Kalkine Media",
-          "date": "2026-12-10T11:36:00.000Z"
+          "title": "Pablito Serato",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVd2Q1V6TFVEQ1NfNG5zVFlZT0VST1B3bW00aXJ2NlQwUHFORVkzcXpOQ1ZsTnFrQ1VDMngwam12R1V5TUF1MUlkNzU1Y3RWSlBCaWFfa3BnSnVoakhIamE0UUF2V0VCTkdwcnJtdHlpUzRkc190YVZZTFVCMThiZw?oc=5",
+          "source": "Transfermarkt",
+          "date": "2026-12-16T16:41:36.000Z"
         }
       ]
     },
@@ -53,47 +59,47 @@
       "name": "Letterboxd",
       "items": [
         {
-          "title": "A fan’s ode to Letterboxd, New Zealand’s greatest modern cultural export",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGxLWkR6aC15alFVd2JzNWdQNk5aTnV4VXRhX2szRlA5bjNVSU83akZXdnVjYmxCdDdCY09oLVhhamE3Z0liR082NHNQZDZYaVhrRTV0Rm5XMXVBMkItaGw2YWJkcm1YZURwcElIc2VQNUl2MXR2ZFFqdHl4WkZUTkZlc2dnVGlxUkZ0bzBGODByZnZFbjRaRDlycVFmUlZLS3hNNkhUUFJpbnRNa0tyaTVfQQ?oc=5",
-          "source": "The Spinoff",
-          "date": "2026-12-15T01:48:48.000Z"
+          "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbkUycFZaelN0TWR5TDdRd0ZSRjRXTGdmNktrTzE2R2QzbjhvdWk3Tk9HZE1lSnBtMlk2c00tM01iWEt4alFycUpEUmxKVGN2aEpCQmpBTEtEZ3kwNUJNYmc0TTZDVU5xS2Z3aEpuQ25hdHhIWFhyRjl0VHNCbjVUblV5VVQwcmR0QjVPc3k1ZTRsMFNlaHZnM3RHa0Y0czI2VElaSEM3bThVQ2luUHBjNXlGamRCTUs0amRzYjdEaXVXZFo3U1ltam1wYVQzdmlUNEtnN2ZOdUpxLWlGWW9GalhHQlc?oc=5",
+          "source": "ArtsHub UK",
+          "date": "2026-12-21T02:22:00.000Z"
         },
         {
-          "title": "The New York Times Co. to buy Letterboxd for $330 million",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSFdYdnJKOUV1S0k3bURUQ0F1aS0tZ204bWQ0SU1oNXd4YkV4Znh2Y3d4VFhNWFhNMjg3aEhSSm9jTWVCZXJZMGl0REZzNnI2VlVuTXQ4SlRjLUo5WXBtRXZ4S05wZEIyMFlyS2ZBaGhqSVlpUllRVGhtNWtNcUMxSktVLVFBYW0wNkFFaHBsVnpQNUJ4Q2FXM0lWd0VVbGJGblkyUHZGSTZSVm9ERl8yUQ?oc=5",
-          "source": "The Post",
-          "date": "2026-12-14T15:26:00.000Z"
+          "title": "New York Times acquires Letterboxd for $330 million",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFUHNOOFpYbS0tM3BjVXdXbk0tRWVxWTFPb1l1TUI2LTdCY204b0U3N3loZUhER3RuNi1jczFTU0hicFBRTnFXUUtSYw?oc=5",
+          "source": "AFP.com",
+          "date": "2026-12-18T20:32:11.000Z"
         },
         {
-          "title": "Weekly Recap: New York Times agrees to buy Letterboxd and sues SpaceXSI over Grok",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY1B3WXNKOXViQmMtVXZRY2tQWWlrNHc4eG43OGhDM3gxbmRhQ2N6R0ZRdTF4NnJ6cG43Tjg2R0hUSWpCTnNaYmNjNEY3Vy1KTUl3SktEeVp4M1hXWWJ3ZmpPT1gyenQ3ZTI2TWNRQUVzTEkxdlJiUlpXZnNtNkpWTTVSTTU4VnJxVGZZMGFkdnBzeElFMjZicmtJUm1wSDl2b1A3TUh5TE44cTl3NXpjcVN4UVBmLWFCY2g3eHlROHlzQmhNSU9qWUxVUE5GeGd0SFF1cTBySDQ5dw?oc=5",
-          "source": "TradingView",
-          "date": "2026-12-14T11:00:00.000Z"
+          "title": "Why Doesn’t the Artworld Have Its Own Letterboxd?",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJCTmxDNmwxelFVVG40RVB1eHUzZml5SFUyRHpFQVN6czhZTWdPWWt0SXVHSmN5T0hpclVGQnotRk1hU2MxbkgxSHh3S1g4NGtWTGZLTGtlckI5Qno1b0ZpMEFJYWxUNkloZm9ZVDlqVnFkTjlnYmJ4RkExdUZEd1QzZlozRVl2NG0yQU9tRQ?oc=5",
+          "source": "The Art Journal",
+          "date": "2026-12-17T17:18:14.000Z"
         },
         {
-          "title": "The New York Times is buying Letterboxd: What it means for users – News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFBIMUt2U0lhWHhkWmFQekFmN3Btb2dTb01GLXFkQUlzZ1FiNmVRaFlVNFUwZ3NfMHNCaVNNN0RmVVVVTmZTTjdiVjBHM1BOcXFUd0JrOFJUYmlTOF9wYVkyUTJvUklkZWx5ck5uUmozLVZOZjlRbWhLZzhBRXZSSjdWZHRmLVM4VjhiYmtMQmpzREF6M1V5bkpaMGNCbFV6NWc?oc=5",
-          "source": "OutNow",
-          "date": "2026-12-13T10:30:00.000Z"
+          "title": "Meredith Kopit Levien’s $330 Million Deal Would Put Letterboxd Under Her Ad Chief",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlIzQkQxQU5kbXNhNnc0QnpvakJiSGJjb1Jvblk0SkQyb3F3bU44SDFKd1JjNTBDcDh5bTVnTlkxTExSN2dZRjdHOE82cEJTckZqUzNOSkMwcUhVbnI5eW5MWFZ0M2NyaHdyUGkyYl9VaWNNUFlBNjFsdUMyLTd5cTNGQ2FpRE55aEJ4OFY5UQ?oc=5",
+          "source": "Observer",
+          "date": "2026-12-16T21:43:47.000Z"
         },
         {
-          "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZVRUdFZfOFBGX0RBS0FrcV95bzlOZW5WSGFBOS1iM2F3YzZ5aFVvTmR4TUFGVEpYbTIydjVhSDU0azlUMTFBaS0xWWdPUGdCTVlkRHYtdW9YRTYtbFF4WXJBcGtrOC02Vm13QWhUeGF1MTFZenM0LWs3TENta3JnUFgycTIxRlctM3Y0X0VaaXIzUC15djNiX3NKT1k?oc=5",
-          "source": "CineD",
-          "date": "2026-12-12T20:56:29.000Z"
+          "title": "New York Times Buys Letterboxd: What Changes for Members",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Sa3RQYmNfQUtCX3VISmlSb2dYSF9ibnFOY181NFpZWjFaeWdfZHlJMkU5N1ItbXVkUUF5bEgxVmpROUw4Z1ZuSjl6LWxfbGpYWjQ0ZjhXcmh3OEd3VEdsdS02MXI0bGQ1clBzVks0Um52U3ZvdlhN?oc=5",
+          "source": "Digital Boom",
+          "date": "2026-12-15T16:59:05.000Z"
         }
       ]
     }
   ],
   "price": {
     "symbol": "TINY.TO",
-    "from": 6.3,
-    "fromDate": "2026-12-07",
-    "to": 6.2,
-    "toDate": "2026-12-14",
+    "from": 6.2,
+    "fromDate": "2026-12-14",
+    "to": 6.11,
+    "toDate": "2026-12-21",
     "live": false,
-    "changePct": -1.6,
+    "changePct": -1.5,
     "src": "https://finance.yahoo.com/quote/TINY.TO/history/"
   },
-  "summary": "10 new headlines across 2 companies, share price -1.6%"
+  "summary": "10 new headlines across 3 companies, share price -1.5%"
 }
