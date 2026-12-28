@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-21T21:58:34.092Z",
-  "snapshotDate": "2026-12-21",
+  "fetchedAt": "2026-12-28T23:42:09.012Z",
+  "snapshotDate": "2026-12-28",
   "requests": 10,
   "errors": [],
   "price": {
     "symbol": "TINY.TO",
     "currency": "CAD",
-    "close": 6.11,
-    "closeDate": "2026-12-21",
+    "close": 5.99,
+    "closeDate": "2026-12-24",
     "live": false,
     "prevClose": 6.2,
-    "prevDate": "2026-12-14",
-    "changePct": -1.5,
+    "prevDate": "2026-12-17",
+    "changePct": -3.4,
     "src": "https://finance.yahoo.com/quote/TINY.TO/history/"
   },
   "releases": [
@@ -103,38 +103,38 @@
       "stale": false,
       "items": [
         {
+          "title": "TINY | Tiny Ltd. Stock Overview (Canada: Toronto)",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBONzJtZW9OVHRyVXp3MXVZMllrU3ZQUktZOXZFRzl1bkd2d3VUM0MySzFMR0RpMTU5OWNyMkprajItZWZGci1OVExiRDI1SDJ3eG9WX2pRT2ZBdHZzSms4UFlac3lRWi1kQVllTTlQRQ?oc=5",
+          "source": "Barron's",
+          "date": "2026-12-24T16:44:00.000Z",
+          "isNew": true
+        },
+        {
+          "title": "Tiny Ltd. Class A Market Cap – TSX:TINY",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tQ0ZXYkRCVXlfU054ZG9pVHpHLVlVbG5MY3VhemxLdXY3SWJ2RUJpU2NaWlhFLV9ibXRKS1V1dW13NDd6NjZ6XzZzSDBVX0U4bmM5c1h6U1R6U0hPc05RVXNPdFhuSVRjaFRmbDRUbjdVajgtLWc?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-23T08:10:52.000Z",
+          "isNew": true
+        },
+        {
           "title": "Live Tiny Ltd. (TINY/CAD) Technical Analysis",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQNHE2eFJOOHZaLW5NQTdJbVRrRkdOVkJoT1BWbTVMVUcyODZKV1ZnLW81T3NvQ1A5YmdEWWpwa0E5b1pXSFctQ3lwQ3N0RGpDSUpLMjZQV185Xzd6a1IweFJuWnF3Y2F3ZzU1Q1ZaVQ?oc=5",
           "source": "Traders Union",
           "date": "2026-12-21T15:14:28.000Z",
-          "isNew": true
-        },
-        {
-          "title": "Tiny (TSX:TINY) - Stock Analysis",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KT01UNkNLZENKaEdhRC0wcnk2eEtqTVRjcUl0dkp0aTBrV3Zja0w1Yjl3UzJDWTV0QkxuQi02NEt2OHBoUTR0Y05fdkhBSXduZGZVRDJGUm53WXZiMWdZSGctWmt6cWdBLUJrajN3?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-12-17T08:00:00.000Z",
-          "isNew": true
-        },
-        {
-          "title": "Tiny Ltd. (TSX:TINY) Expands Its Reach Across Digital Markets",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2hWUDhNM2JUTllmQ3pOck5EQUJZYzF4ZzRaMUMtUE9jNEJKak1JMF9zRUJxbVRRdi1TQ21mSFVlcXQ3SGpBcHdRdFRsM3lmNXlKVmdyV2hMbmhPdnlNd0JHWnZ3VElSbC1rVEtjVTBZUE9BbW9aZEUyWHBDWTZkLTg3YUJFdU4zc2xscVRmQm4ycDFNN0doSHZ3N0FuSWZmSWk0?oc=5",
-          "source": "Kalkine Media",
-          "date": "2026-12-15T22:58:00.000Z",
-          "isNew": true
-        },
-        {
-          "title": "S&P/TSX Composite Spotlight: Tiny Draws Investor Attention as Key Catalysts Approach (TSX:TINY)",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2kydDdJNDhuRFlyNjEyNE1Rc2xpc2FMVmw2WjVBbEg1SGswUjRQbDFSVEdicnNXTk1iZ0ItNmU2U1o2ZlRiWDVkTUhCU3JvSVRrOFZYS0xOMXRSYm9yMnQzakVidTdmejFfaHlrVU5xTGQ1bUFXbHBxYWpDeXM5enBJeE1EMW1UUEJJY0pERF9QUEFPRmxVUmNvMGJlZENLNGtfUndEY3hkSFFTVEJFaXRKWGtfZXRISFZUa3RrV1dvdw?oc=5",
-          "source": "kalkine.ca",
-          "date": "2026-12-14T16:41:00.000Z",
           "isNew": false
         },
         {
           "title": "Letterboxd sale a boon to Tiny (TSX:TINY), this analyst says",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcl9uMlEzU0J5Qm5GWExnWGIwOEdUNm15VkNueXVkeWhURWE3STM1dGRWMy1HYnYzejZ2SU9TTHl3Y1FTWVhqbDhIMWdLU2hTNHBXRzBrT1NwS3FRd2VXbGZucmdlSnpSc0N4ZjZrTGdNM3A1ejdBYmtCXzZxTzlvUHF4MDlFNmdJTVFoeXVUdXhlYkhYTFFEYlk3QQ?oc=5",
           "source": "Cantech Letter",
-          "date": "2026-12-11T16:49:43.000Z",
+          "date": "2026-12-11T08:00:00.000Z",
+          "isNew": false
+        },
+        {
+          "title": "Tiny Ltd. (TSX:TINY) Expects About C$110 Million From Letterboxd Sale to The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUdrMUpOUDVHLWxKU1AxSzZxd01kQWVrc0ktajJ6eGtuVmVNMGNwX1NjMHAyb0sxQVFOdlY5clFNSmFyYXY1ZlM1aWdVTkNrTmFhT0FrMmtYQ0tkN21FZnBSWnlpM1U4djNSWjhJcXNSNEdOUkhVNEpZbHVER2U5S1kzanF5U0lIYlZHeUh6Z1lIajBmMGVMSk9PVEVrQ19fS1c5c1hDVnFVUnpUellFUVMtOWhLc3Jvd0lQV0tB?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-10T08:00:00.000Z",
           "isNew": false
         }
       ]
@@ -159,13 +159,6 @@
           "isNew": false
         },
         {
-          "title": "Metalab launches $15m CVC unit",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGlrYS1rRHhLZ0pTeThNM01KYXdvODRuYlgtbjdjRFlycVJMUzhadmlhcGV5OUcxMW1WblZaMkxoakZpNklNRU5DLWxqLXJFNU55ZXZLSHFLM3llYzE3eUZieW0wVWF2cHZDVG8wcWYzaldCS0ZwbTRDODUyWFNDS3BJUm5tN28?oc=5",
-          "source": "Global Venturing",
-          "date": "2024-04-11T07:00:00.000Z",
-          "isNew": false
-        },
-        {
           "title": "Metalab goes from quietly building the internet to investing in it",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNblpndngwMnc5dlJ4WWVVOE5ZblI0Y0JkRkhXaWwwSTZqOHBxbTBpS1ZiYVVsdWVxWGh5VWo5TU9uc09xcDJsZG5oM09ScUUtbGk2NC1uclktTHVOY3QycmhfSUk1YmdiTTdjNHM2TVpYQkJQNGZpdFZ3aUdwLUpGajQ1RXk?oc=5",
           "source": "TechCrunch",
@@ -183,15 +176,8 @@
           "title": "Free openDJ imports Serato cues, loops and beatgrids",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1gyU2R0UFVHd1daZmEtQWlLdm5tU2NKZU5JdEp1TXd3M2x3WWFaWlNFa3ZJbkFXekNVelllQ3lzSjhFejQyZk1tUXh3N1o1ZG1ad3lhQl9fNmpfU204LVUybV83T0NQNUFYVVpYUGhMSXFTRE1CRFE4SHJqTnRsaU9SaWJjeVpKT2JMM1dDMExPdUk4SVhxeWZ1UzA?oc=5",
           "source": "Notebookcheck",
-          "date": "2026-12-16T21:17:00.000Z",
-          "isNew": true
-        },
-        {
-          "title": "Pablito Serato",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVd2Q1V6TFVEQ1NfNG5zVFlZT0VST1B3bW00aXJ2NlQwUHFORVkzcXpOQ1ZsTnFrQ1VDMngwam12R1V5TUF1MUlkNzU1Y3RWSlBCaWFfa3BnSnVoakhIamE0UUF2V0VCTkdwcnJtdHlpUzRkc190YVZZTFVCMThiZw?oc=5",
-          "source": "Transfermarkt",
-          "date": "2026-12-16T16:41:36.000Z",
-          "isNew": true
+          "date": "2026-12-16T08:00:00.000Z",
+          "isNew": false
         },
         {
           "title": "Algoriddim's djay Pro 6 Lands Two Star DJs as Serato Faces Defections",
@@ -212,6 +198,13 @@
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbTFDcldDV3JPTzlDRDkzQ2lmOHQ0MWllZmxRc2hBcjFBSE9KUXNVV3VfN1JLOVJPYkljYzEtN0NzcE9wMHJ1OXhNRE0xWEV1cUJ6bFY0MkFTNngxcjFHTk9jczhZM2Nfc3YxT2xtSDVhS0ZvMy1wRm4tVDNuNXRBTTV0TWk2Q2Q4OUZkSEdFMG5MazVvbUdNMG9fRHBydkZrOW9oZVBSb0x6QUdNSndoakJCZG9UTnhmcmNTczNfaTQwdmdMeFJVbjRqdF9iVGJyT2ptSUE0TVlIN3VVTTVrdXRpSTdaUQ?oc=5",
           "source": "Los Angeles Downtown News",
           "date": "2026-11-30T08:00:00.000Z",
+          "isNew": false
+        },
+        {
+          "title": "Serato Opens SoundSpace In Los Angeles, A Creative Playground For DJs, Producers And Artists",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZko2eXNRV2hHLV92amtqUVdxbWlBWWRnNE9EdjkwcVdyWWE0UGhnajFSa2JvZExaS213bDFNS3pvV1ppWloxcWVXNFRDclZ4UXFrZ0pTLTc1cUs4WnlEcDF3MVVENzE2MlFJc21RWnMtT0hIVm0wUGZTN1VIdTlPN2J5OG9vZXFQaEFlRGRyLW9iNEV5N3hTSHNLNzRXY0gzN2drNi1aS3ZQVzhGU1hlNVJhUjV2bzVVVTNoWHdQTlBFZjd6Y2NJVlJFbm8?oc=5",
+          "source": "That Eric Alper",
+          "date": "2026-11-26T08:00:00.000Z",
           "isNew": false
         }
       ]
@@ -243,17 +236,17 @@
           "isNew": false
         },
         {
+          "title": "WeCommerce announces new hires, including CFO",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2Tl9zcmVMb0l5Mnk4YVVpd2ZKaWxCMjVyMlBOS2NCd2JtS2trYXMzMU1wVkRPWHJJc1oyeHJyQ3FZaF9wSV9hWExTcVVNN2tlOHJWZFJtbWpPV0ViT3B3SmNNNXpvOVJ4ZnRVRV9DLXhGTGs?oc=5",
+          "source": "BetaKit",
+          "date": "2021-09-17T07:00:00.000Z",
+          "isNew": false
+        },
+        {
           "title": "Acquisition roundup: Converge, WeCommerce, Carebook, Deloitte Canada, Mednow",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc1RJbDdOX3lmcXJpZ25XeThSZ2lmSTJuLWdzM0FDZVlDbDhzRzRlMlp2TkhUMXRmNWhyLTNEOGY2dUFlalo2NDlEalI1UmhhWU8wYXdWcXduNFpoVkNqaFFTN2xIV1VjNE1FdlVJWHdyWFMyWEhWWjJTME9CekkwQjdfOXN0Wl9pUWNNeXBPQnM2ZEJNVGZj?oc=5",
           "source": "BetaKit",
           "date": "2021-08-09T07:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "WeCommerce Announces Closing of Acquisition of Stamped",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ2k2b1BUQlpVNk5iQ1NuVHltcVZvN3o5dmhObzJ3cmxMRkw3MTcyOW1FZEwtQm9RaVZRbk50Y0ZNR25mNWNRYXYtYXZhMFBlOVN4QXp2b2dLSUNMdFBTZVN2UUszZU9aSFdyVUdaYnFvRXk5ZXFrcW5VZ0FqMkIzVzVKNXNzUGI1WWxnQTZOMUhQa2pNLWhpOURKQ3pPbUhVU1ZyRVJZX25UeTNvcl91aA?oc=5",
-          "source": "Business Wire",
-          "date": "2021-04-06T07:00:00.000Z",
           "isNew": false
         }
       ]
@@ -299,6 +292,13 @@
       "stale": false,
       "items": [
         {
+          "title": "Custom icons for Daytona by Nicolas Solerieu on Dribbble",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWYWRRZ2Yxc1JXSVRzVV82U3llQmlTNTNqWUFmOGI5Ql9XenBiamgyNVZFNHVpcDYzOGZB?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-23T00:15:44.000Z",
+          "isNew": true
+        },
+        {
           "title": "A top designer was banned from Dribbble. Now he’s building his own competitor.",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQndyN2pKdGNqM2M5dEJqWFh6V3BrRUdjcHQybWh6WDByVldoMUo5MkRpOVE3SlpJdWV6ay1XMzh4TkZhWXE0TVUxWW11VjZnZnY5dHZlYm9RQTNwWjBfeFVRMmFIT2U1THBxWVJEbDhSaEZ1enNfMzBSTVVOYktWOFBRY05oNlE4bF9XZTNFVUs0aWp3LWUtaVZKVUpoVDRFUXBkeHU0elZEWWFIMU53?oc=5",
           "source": "TechCrunch",
@@ -317,13 +317,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFaEd4amYzVVFTN3VLZ2pSVlI4WnNZN2IzZEpvYUZySHJtUUF2WTljcWdwQXN6SnFZNHg2ZWtmaGI5QWQtbUNYTGtUbWNjbDMxT09aRWl1bkw3Q3VDZnpjalg2dXJ2YW9jbGxuUTdvcw?oc=5",
           "source": "MakeUseOf",
           "date": "2021-05-01T07:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Diffusion on Niche Social Media Sites: The Dribbble Project",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON0JNSzIyektiUmY4UW03VXNRQXhKOU5Oa2k4cHhYUnJsQnUyY1kwRS16cGJvb1pUdllyMU1QMWFjTVE5M1k5WjNOQTM4MmRZanBTNE9BRlF2S3Rxa0RwSXE5R1VuMDUwRFZqbG5uRDRoNncxU011eFEtNjNYWmYyVFNpMk9Rel84UGx0cTlJSXRJOHpxdEdpWXh6SllJejI2OENTdERsVGdsdlUyOWYtRktsTzJnVkw4TmthZzBYQzk5V1c4cVhNMlZR?oc=5",
-          "source": "iSchool | Syracuse University",
-          "date": "2020-12-08T08:00:00.000Z",
           "isNew": false
         },
         {
@@ -349,9 +342,9 @@
         },
         {
           "title": "Creative Market Brings Design Asset Discovery to Claude and ChatGPT",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUnlKV2xaOWxiaVFRREpYUVlnT3NKbm9UM0lRWDVlOEJ6MGlyclVySUdNOHR0M04tMEN1RGw0d2lYMEVKaUwxbU5yYmNNNmJFMDVxVXhFRlBhQ2dIM0gwX2p0ZkN3LXBJSkhvUUVvaTBnMlF3WGk2NExlMmZYbENLb3k2ZXJBZkM5UXhaUVBCbDQwT3VWWHI0S2VLRnJpOGlnX0VETGs0MjB5Q0FGWENqdmpzQjUtSUNrN2lBN2dmRFYyd0VZNUVweVlJOVl3d1FWQWdnVWZjNVdHSUk4OTV4T3FvT3g?oc=5",
-          "source": "ACCESS Newswire",
-          "date": "2026-12-04T14:55:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTJjR0h4TFZ5ajBCdDZLQkxmWkxKUDYzdWdLRkNWd2FOcWhmNVM4SmJvSEZnbWgzVEsxLVM5Vy1Fc193R2tfdXBLVDZHTlhqa2NRNXBCd1FZT2pvR2tzWk52Y3NkWU9jMXM2QkdVYUx0dWxYaThTWUxPN1V4SFVkY3piZXZuT0d2ZWFDY1p4OHdDc2t4ZkpRVXpuTUZuRjBY?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-04T08:00:00.000Z",
           "isNew": false
         },
         {
@@ -362,17 +355,17 @@
           "isNew": false
         },
         {
-          "title": "Creative Market Introduces Meadow Mist as its Color of the Season",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQVhvVVlzSlRuRlJ6ZENxOTNIMjE3Y1N6UVJrZU1JVXB2QXVGb1dKNjlMM3NmaEw1SDRpcWdRQ2J3dF9fakhrMmhKdmxkazNqWWtsRS02MHFjd04tcUVxa1QwbC1VZTVFXy05d2E0aGZuSHlpVXk5Y1l2RkZ3YjJPeVR5dGluSXA0SEQwM2Q4TXVncGJrOE5qbkdibHlRZlp2U2hGRFdMdm9GdDQ3YzMtbFVHeEtQYy1WRXIyRHc2OHNPSDJXSms1N0NIb1Nya3UzREg0MWU0aWcxN21m?oc=5",
-          "source": "newswire.com",
-          "date": "2026-05-22T07:00:00.000Z",
-          "isNew": false
-        },
-        {
           "title": "Dubai: Ramadan Nights Programmes Unveiled, Featuring Creative Markets, Workshops & More!",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkt6NHY5UDJwazZOVDM1OTN5Ynd5M09RZjhadXJxRzNoOGZMc0pnN3lmZDlQUnVfVlpDR244ME9uTkVQaGZKelF4a0RJdnhkV21VTmFjZk1KZTJZazcyTmVtOGtyRXZFam05VHhCNUFHeWVsSWRJbGdRZ01OMjhmU2Y2YjlRWnotUWxxNm9wUGJSQ1ZzZUR3dVlRQUNhUTk1M204NjRERjF0YTJNbzRsWGxEbGpWS2ZndVdRVWFOWkk2TUNNLUsyU0V30gHPAUFVX3lxTFBibzVKaDBoaU9sWlk2cWVGX1EyS0dKVVlDUmpQYWh2dUhzVERvdjRubUltZG9ucGNidHQ2WXMtekh0dlJ3aHljUThmQVkzOVRzX3RUSUVMWGhVYW9sSXR4MFhldHcwSmpMM2pXR0Z2cGJXOVhOMHRrNHoxVVRZZlZjWDFJSUZKdnhGSHB4OEdRM0hsbThOUldqVEkxZzdJUk9KRGlrNTU0ejlaWXBTTkRIdnFUQmxBalYtX3FpUFlNdDJ0RWc3b2wxWUQtN3ZvTQ?oc=5",
           "source": "Curly Tales",
           "date": "2026-02-20T08:00:00.000Z",
+          "isNew": false
+        },
+        {
+          "title": "The Future of Design: Creative Market Releases 2026 Trend Forecast",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa0VRdEJFMjdGbFA2VWwtUHBZT0FXX1F4MlhfR1loTFUwdVpzZ2R5UzhZcEpaSUVsWGtsUUYxa2p2R1FSZzk5a0dTOEtzTk1LTTNtUkF2bTFLQ09ZZVlPQlBNUC1oaWZvWWFLUE5vVTRLcV9QVUZ6UTFiSGE0ZGU4eXpKdzlHU1Q3YjA3Q1F4bUw3R1lzY0c2Y2R6Um1sTENuODNHck5Gc2RTdWxrdzVwdFpWc0hVRFExbF9mbDZQa3pIMXBmY05xbGdRUUJ4NnFoZmNHRXZXT3JCOEh4?oc=5",
+          "source": "newswire.com",
+          "date": "2026-02-17T08:00:00.000Z",
           "isNew": false
         }
       ]
@@ -383,10 +376,17 @@
       "stale": false,
       "items": [
         {
-          "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbkUycFZaelN0TWR5TDdRd0ZSRjRXTGdmNktrTzE2R2QzbjhvdWk3Tk9HZE1lSnBtMlk2c00tM01iWEt4alFycUpEUmxKVGN2aEpCQmpBTEtEZ3kwNUJNYmc0TTZDVU5xS2Z3aEpuQ25hdHhIWFhyRjl0VHNCbjVUblV5VVQwcmR0QjVPc3k1ZTRsMFNlaHZnM3RHa0Y0czI2VElaSEM3bThVQ2luUHBjNXlGamRCTUs0amRzYjdEaXVXZFo3U1ltam1wYVQzdmlUNEtnN2ZOdUpxLWlGWW9GalhHQlc?oc=5",
-          "source": "ArtsHub UK",
-          "date": "2026-12-21T02:22:00.000Z",
+          "title": "Letterboxd, the app every film lover should have on their phone",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQblZuZ2N2Z205NGRUei13VFBZNC02MXBlSEVyX09GbEFkMHhxYnJQc1pNN1lPOGlZLUFwdEt2LTBZRl96X3J2Vi1RMTNQTm1HRjY1eWkyb1pOOTkteGs0bDBveFdSeWMyYXZPZTFFakRwREpUNkdSZkU1bVk1LWVCc0RnZ0tIdktxOGFFQzlYY0EtRVpGNWJQQmZYU3ZYMEZkeFhpdVRhdVhmOHdRYjc3MjVvX0Fsc09xX1U4S0tDa20xOTc3dktPQ2k5WWtQN3BHb25VTzJRY9IB3AFBVV95cUxOTEw2emgwbnVtRVR3TUE5V1JKSHRLQzlNb180bGF2NkdwYWlMUXhNUENCWHYzRDlsd2FYYlN6aW5uTnpxWXF1Y29xMllCaHdKY01ic1BrTVFBWU1NenVNVEV6ZUg2WnVNMHBrb2I0VGNUTl90SVN6aUNtRUVKeG91NE9VY3ZQVEdHZHhHZHlscGNKTElOX2tnSUhQNUQxQnpPdDBZSGtDUlloUVJBS3BoUk15MXg0Ukh2WWEwOEVLeFVfVXBtdTVQdm1QWW5EQ29FM1dSNkJKUDJxUW1U?oc=5",
+          "source": "The Times of India",
+          "date": "2026-12-24T11:01:00.000Z",
+          "isNew": true
+        },
+        {
+          "title": "New York Times Poised for 2027 Growth on Strong Digital Business, Letterboxd Deal, BofA Says",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hEZW1xdVRrdHFxR0JOT1NmZWRydnlzSDZHclJ5OUM2NkI1Y1p1M1QxazNjVWdQaW9DaTA3S1Nma3N2UFBEeUFqbEw4RlE1WDlESXU2eEQxNkltTndSYXVCMVlDYWZPQzloUWJwRDNOVnZlMlNoakVnZ3FBV3NFc2RPY1RpUkI2cmxpX0JaazRMTXJQSFI3ZU5TV2hXWjl3WFZzYW9pRWVTZGw1d1hfU0VXYTNUX1BsQVVFcnVsVlgxUnBVaDlja19HNnR6eTJwZ1RwbWY1QTdUM2c?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-22T15:51:13.000Z",
           "isNew": true
         },
         {
@@ -394,28 +394,21 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFUHNOOFpYbS0tM3BjVXdXbk0tRWVxWTFPb1l1TUI2LTdCY204b0U3N3loZUhER3RuNi1jczFTU0hicFBRTnFXUUtSYw?oc=5",
           "source": "AFP.com",
           "date": "2026-12-18T20:32:11.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Why Doesn’t the Artworld Have Its Own Letterboxd?",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJCTmxDNmwxelFVVG40RVB1eHUzZml5SFUyRHpFQVN6czhZTWdPWWt0SXVHSmN5T0hpclVGQnotRk1hU2MxbkgxSHh3S1g4NGtWTGZLTGtlckI5Qno1b0ZpMEFJYWxUNkloZm9ZVDlqVnFkTjlnYmJ4RkExdUZEd1QzZlozRVl2NG0yQU9tRQ?oc=5",
           "source": "The Art Journal",
           "date": "2026-12-17T17:18:14.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
-          "title": "Meredith Kopit Levien’s $330 Million Deal Would Put Letterboxd Under Her Ad Chief",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlIzQkQxQU5kbXNhNnc0QnpvakJiSGJjb1Jvblk0SkQyb3F3bU44SDFKd1JjNTBDcDh5bTVnTlkxTExSN2dZRjdHOE82cEJTckZqUzNOSkMwcUhVbnI5eW5MWFZ0M2NyaHdyUGkyYl9VaWNNUFlBNjFsdUMyLTd5cTNGQ2FpRE55aEJ4OFY5UQ?oc=5",
-          "source": "Observer",
-          "date": "2026-12-16T21:43:47.000Z",
-          "isNew": true
-        },
-        {
-          "title": "New York Times Buys Letterboxd: What Changes for Members",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Sa3RQYmNfQUtCX3VISmlSb2dYSF9ibnFOY181NFpZWjFaeWdfZHlJMkU5N1ItbXVkUUF5bEgxVmpROUw4Z1ZuSjl6LWxfbGpYWjQ0ZjhXcmh3OEd3VEdsdS02MXI0bGQ1clBzVks0Um52U3ZvdlhN?oc=5",
-          "source": "Digital Boom",
-          "date": "2026-12-15T16:59:05.000Z",
-          "isNew": true
+          "title": "Weekly Recap: New York Times agrees to buy Letterboxd and sues SpaceXSI over Grok",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY1B3WXNKOXViQmMtVXZRY2tQWWlrNHc4eG43OGhDM3gxbmRhQ2N6R0ZRdTF4NnJ6cG43Tjg2R0hUSWpCTnNaYmNjNEY3Vy1KTUl3SktEeVp4M1hXWWJ3ZmpPT1gyenQ3ZTI2TWNRQUVzTEkxdlJiUlpXZnNtNkpWTTVSTTU4VnJxVGZZMGFkdnBzeElFMjZicmtJUm1wSDl2b1A3TUh5TE44cTl3NXpjcVN4UVBmLWFCY2g3eHlROHlzQmhNSU9qWUxVUE5GeGd0SFF1cTBySDQ5dw?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-14T11:00:00.000Z",
+          "isNew": false
         }
       ]
     }

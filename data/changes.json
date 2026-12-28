@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T21:58:34.743Z",
+  "generatedAt": "2026-12-28T23:42:09.759Z",
   "from": {
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T11:16:53.919Z",
+    "date": "2026-12-21",
+    "fetchedAt": "2026-12-21T21:58:34.092Z",
     "reconstructed": false
   },
   "to": {
-    "date": "2026-12-21",
-    "fetchedAt": "2026-12-21T21:58:34.092Z"
+    "date": "2026-12-28",
+    "fetchedAt": "2026-12-28T23:42:09.012Z"
   },
   "hasChanges": true,
   "releases": [],
@@ -17,40 +17,28 @@
       "name": "Tiny Ltd.",
       "items": [
         {
-          "title": "Live Tiny Ltd. (TINY/CAD) Technical Analysis",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQNHE2eFJOOHZaLW5NQTdJbVRrRkdOVkJoT1BWbTVMVUcyODZKV1ZnLW81T3NvQ1A5YmdEWWpwa0E5b1pXSFctQ3lwQ3N0RGpDSUpLMjZQV185Xzd6a1IweFJuWnF3Y2F3ZzU1Q1ZaVQ?oc=5",
-          "source": "Traders Union",
-          "date": "2026-12-21T15:14:28.000Z"
+          "title": "TINY | Tiny Ltd. Stock Overview (Canada: Toronto)",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBONzJtZW9OVHRyVXp3MXVZMllrU3ZQUktZOXZFRzl1bkd2d3VUM0MySzFMR0RpMTU5OWNyMkprajItZWZGci1OVExiRDI1SDJ3eG9WX2pRT2ZBdHZzSms4UFlac3lRWi1kQVllTTlQRQ?oc=5",
+          "source": "Barron's",
+          "date": "2026-12-24T16:44:00.000Z"
         },
         {
-          "title": "Tiny (TSX:TINY) - Stock Analysis",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KT01UNkNLZENKaEdhRC0wcnk2eEtqTVRjcUl0dkp0aTBrV3Zja0w1Yjl3UzJDWTV0QkxuQi02NEt2OHBoUTR0Y05fdkhBSXduZGZVRDJGUm53WXZiMWdZSGctWmt6cWdBLUJrajN3?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-12-17T08:00:00.000Z"
-        },
-        {
-          "title": "Tiny Ltd. (TSX:TINY) Expands Its Reach Across Digital Markets",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2hWUDhNM2JUTllmQ3pOck5EQUJZYzF4ZzRaMUMtUE9jNEJKak1JMF9zRUJxbVRRdi1TQ21mSFVlcXQ3SGpBcHdRdFRsM3lmNXlKVmdyV2hMbmhPdnlNd0JHWnZ3VElSbC1rVEtjVTBZUE9BbW9aZEUyWHBDWTZkLTg3YUJFdU4zc2xscVRmQm4ycDFNN0doSHZ3N0FuSWZmSWk0?oc=5",
-          "source": "Kalkine Media",
-          "date": "2026-12-15T22:58:00.000Z"
+          "title": "Tiny Ltd. Class A Market Cap – TSX:TINY",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tQ0ZXYkRCVXlfU054ZG9pVHpHLVlVbG5MY3VhemxLdXY3SWJ2RUJpU2NaWlhFLV9ibXRKS1V1dW13NDd6NjZ6XzZzSDBVX0U4bmM5c1h6U1R6U0hPc05RVXNPdFhuSVRjaFRmbDRUbjdVajgtLWc?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-23T08:10:52.000Z"
         }
       ]
     },
     {
-      "id": "serato",
-      "name": "Serato",
+      "id": "dribbble",
+      "name": "Dribbble",
       "items": [
         {
-          "title": "Free openDJ imports Serato cues, loops and beatgrids",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1gyU2R0UFVHd1daZmEtQWlLdm5tU2NKZU5JdEp1TXd3M2x3WWFaWlNFa3ZJbkFXekNVelllQ3lzSjhFejQyZk1tUXh3N1o1ZG1ad3lhQl9fNmpfU204LVUybV83T0NQNUFYVVpYUGhMSXFTRE1CRFE4SHJqTnRsaU9SaWJjeVpKT2JMM1dDMExPdUk4SVhxeWZ1UzA?oc=5",
-          "source": "Notebookcheck",
-          "date": "2026-12-16T21:17:00.000Z"
-        },
-        {
-          "title": "Pablito Serato",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVd2Q1V6TFVEQ1NfNG5zVFlZT0VST1B3bW00aXJ2NlQwUHFORVkzcXpOQ1ZsTnFrQ1VDMngwam12R1V5TUF1MUlkNzU1Y3RWSlBCaWFfa3BnSnVoakhIamE0UUF2V0VCTkdwcnJtdHlpUzRkc190YVZZTFVCMThiZw?oc=5",
-          "source": "Transfermarkt",
-          "date": "2026-12-16T16:41:36.000Z"
+          "title": "Custom icons for Daytona by Nicolas Solerieu on Dribbble",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWYWRRZ2Yxc1JXSVRzVV82U3llQmlTNTNqWUFmOGI5Ql9XenBiamgyNVZFNHVpcDYzOGZB?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-23T00:15:44.000Z"
         }
       ]
     },
@@ -59,47 +47,29 @@
       "name": "Letterboxd",
       "items": [
         {
-          "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbkUycFZaelN0TWR5TDdRd0ZSRjRXTGdmNktrTzE2R2QzbjhvdWk3Tk9HZE1lSnBtMlk2c00tM01iWEt4alFycUpEUmxKVGN2aEpCQmpBTEtEZ3kwNUJNYmc0TTZDVU5xS2Z3aEpuQ25hdHhIWFhyRjl0VHNCbjVUblV5VVQwcmR0QjVPc3k1ZTRsMFNlaHZnM3RHa0Y0czI2VElaSEM3bThVQ2luUHBjNXlGamRCTUs0amRzYjdEaXVXZFo3U1ltam1wYVQzdmlUNEtnN2ZOdUpxLWlGWW9GalhHQlc?oc=5",
-          "source": "ArtsHub UK",
-          "date": "2026-12-21T02:22:00.000Z"
+          "title": "Letterboxd, the app every film lover should have on their phone",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQblZuZ2N2Z205NGRUei13VFBZNC02MXBlSEVyX09GbEFkMHhxYnJQc1pNN1lPOGlZLUFwdEt2LTBZRl96X3J2Vi1RMTNQTm1HRjY1eWkyb1pOOTkteGs0bDBveFdSeWMyYXZPZTFFakRwREpUNkdSZkU1bVk1LWVCc0RnZ0tIdktxOGFFQzlYY0EtRVpGNWJQQmZYU3ZYMEZkeFhpdVRhdVhmOHdRYjc3MjVvX0Fsc09xX1U4S0tDa20xOTc3dktPQ2k5WWtQN3BHb25VTzJRY9IB3AFBVV95cUxOTEw2emgwbnVtRVR3TUE5V1JKSHRLQzlNb180bGF2NkdwYWlMUXhNUENCWHYzRDlsd2FYYlN6aW5uTnpxWXF1Y29xMllCaHdKY01ic1BrTVFBWU1NenVNVEV6ZUg2WnVNMHBrb2I0VGNUTl90SVN6aUNtRUVKeG91NE9VY3ZQVEdHZHhHZHlscGNKTElOX2tnSUhQNUQxQnpPdDBZSGtDUlloUVJBS3BoUk15MXg0Ukh2WWEwOEVLeFVfVXBtdTVQdm1QWW5EQ29FM1dSNkJKUDJxUW1U?oc=5",
+          "source": "The Times of India",
+          "date": "2026-12-24T11:01:00.000Z"
         },
         {
-          "title": "New York Times acquires Letterboxd for $330 million",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFUHNOOFpYbS0tM3BjVXdXbk0tRWVxWTFPb1l1TUI2LTdCY204b0U3N3loZUhER3RuNi1jczFTU0hicFBRTnFXUUtSYw?oc=5",
-          "source": "AFP.com",
-          "date": "2026-12-18T20:32:11.000Z"
-        },
-        {
-          "title": "Why Doesn’t the Artworld Have Its Own Letterboxd?",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJCTmxDNmwxelFVVG40RVB1eHUzZml5SFUyRHpFQVN6czhZTWdPWWt0SXVHSmN5T0hpclVGQnotRk1hU2MxbkgxSHh3S1g4NGtWTGZLTGtlckI5Qno1b0ZpMEFJYWxUNkloZm9ZVDlqVnFkTjlnYmJ4RkExdUZEd1QzZlozRVl2NG0yQU9tRQ?oc=5",
-          "source": "The Art Journal",
-          "date": "2026-12-17T17:18:14.000Z"
-        },
-        {
-          "title": "Meredith Kopit Levien’s $330 Million Deal Would Put Letterboxd Under Her Ad Chief",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlIzQkQxQU5kbXNhNnc0QnpvakJiSGJjb1Jvblk0SkQyb3F3bU44SDFKd1JjNTBDcDh5bTVnTlkxTExSN2dZRjdHOE82cEJTckZqUzNOSkMwcUhVbnI5eW5MWFZ0M2NyaHdyUGkyYl9VaWNNUFlBNjFsdUMyLTd5cTNGQ2FpRE55aEJ4OFY5UQ?oc=5",
-          "source": "Observer",
-          "date": "2026-12-16T21:43:47.000Z"
-        },
-        {
-          "title": "New York Times Buys Letterboxd: What Changes for Members",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Sa3RQYmNfQUtCX3VISmlSb2dYSF9ibnFOY181NFpZWjFaeWdfZHlJMkU5N1ItbXVkUUF5bEgxVmpROUw4Z1ZuSjl6LWxfbGpYWjQ0ZjhXcmh3OEd3VEdsdS02MXI0bGQ1clBzVks0Um52U3ZvdlhN?oc=5",
-          "source": "Digital Boom",
-          "date": "2026-12-15T16:59:05.000Z"
+          "title": "New York Times Poised for 2027 Growth on Strong Digital Business, Letterboxd Deal, BofA Says",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hEZW1xdVRrdHFxR0JOT1NmZWRydnlzSDZHclJ5OUM2NkI1Y1p1M1QxazNjVWdQaW9DaTA3S1Nma3N2UFBEeUFqbEw4RlE1WDlESXU2eEQxNkltTndSYXVCMVlDYWZPQzloUWJwRDNOVnZlMlNoakVnZ3FBV3NFc2RPY1RpUkI2cmxpX0JaazRMTXJQSFI3ZU5TV2hXWjl3WFZzYW9pRWVTZGw1d1hfU0VXYTNUX1BsQVVFcnVsVlgxUnBVaDlja19HNnR6eTJwZ1RwbWY1QTdUM2c?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-22T15:51:13.000Z"
         }
       ]
     }
   ],
   "price": {
     "symbol": "TINY.TO",
-    "from": 6.2,
-    "fromDate": "2026-12-14",
-    "to": 6.11,
-    "toDate": "2026-12-21",
+    "from": 6.11,
+    "fromDate": "2026-12-21",
+    "to": 5.99,
+    "toDate": "2026-12-24",
     "live": false,
-    "changePct": -1.5,
+    "changePct": -2,
     "src": "https://finance.yahoo.com/quote/TINY.TO/history/"
   },
-  "summary": "10 new headlines across 3 companies, share price -1.5%"
+  "summary": "5 new headlines across 3 companies, share price -2%"
 }
